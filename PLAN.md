@@ -18,8 +18,8 @@ detail, so a blank field is the safe default and the score reports invented valu
    is why it is not the headline.
 2. **No tuning to the answers:** prompt and rules are tuned on 15 recordings (the first 15 by file name);
    the score is reported for all 50 and for the 35 untouched ones separately.
-3. **Publication:** a private GitHub repository under the `big-crazy-robot` account, reviewers invited;
-   our transcripts and filled cards are in it (`output/`), the studio's `data/` is not. The brief asks
+3. **Publication:** a GitHub repository under the `big-crazy-robot` account - created private, made
+   public on the developer's instruction the same day, so reviewers need no invitation; our transcripts and filled cards are in it (`output/`), the studio's `data/` is not. The brief asks
    only for "repo link/zip, filled cards and README", so this fits it. The repo-local git identity is set.
 4. **Spending cap on the provided key:** $10.
 5. **AI log:** the redacted export ships as optional evidence. Before publishing, remove personal data
@@ -46,8 +46,9 @@ detail, so a blank field is the safe default and the score reports invented valu
   details and failure analysis in `README.md`. Spent $2.78 of the $10 key.
 - Not done: step 6 was done on the tuning set only (two prompt rounds); nothing was tuned after the
   held-out score was seen.
-- Next (needs the developer's yes): scrub personal data from what ships, export the AI log, create the
-  private repository, commit, push, reply to the email.
+- Published: https://github.com/big-crazy-robot/casualty-card-scribe (public). The commit e-mail stays
+  as the developer set it.
+- Next (the developer's): edit the AI-tools section of the README, reply to the email with the link.
 - Independent review (05.12.2026) found, and these were fixed: a junctional tourniquet's time was lost,
   conflicting values of two tourniquets on one limb were merged silently, the quote check matched parts
   of words, a limb with no side ticked both sides, a fifth set of vitals was dropped. Found and disclosed

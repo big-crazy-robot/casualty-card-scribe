@@ -179,7 +179,7 @@ Built in one sitting with Claude Code. *(Draft from the session - to be edited b
 - **Delegated:** reading the form and data, all code and tests, the model and price research against
   live documentation, the experiments.
 - **Decided by me:** what the headline number is; the 15/35 split against tuning to the answers; a $10
-  spending cap with "check the key's limit first, save every result, ask before anything costly"; private
+  spending cap with "check the key's limit first, save every result, ask before anything costly"; a
   repository without the studio's data.
 - **Where the first plan was changed by evidence:** one speech-to-text system became three after the
   bake-off; a transcription model was rejected for inventing fluent text; "accuracy over all fields" was

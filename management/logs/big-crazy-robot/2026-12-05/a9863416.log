@@ -200,3 +200,38 @@ Known weaknesses, all named in the README:
 prompt:
 1b 2a
 
+turn:
+model=claude-fable-5-2 effort=medium duration=2m2s subagents=0 tools=9: Bash×9
+
+answer:
+**Done**
+The project is published as a private repository under big-crazy-robot: https://github.com/big-crazy-robot/casualty-card-scribe
+It holds one commit with 459 files: the code, the README, all 50 filled cards (PDF and data), the transcripts, the score, the plan, the tracker and the redacted AI session log. The studio's data and the key are not in it. Your choice to ship with the disclosure and skip a second run is recorded in the plan; spend stays at $2.78.
+**How solid this is**
+- **Ran:** lint, formatting, the 41 tests and the scoring script all pass on exactly what was committed; the headline is unchanged at 93.9%.
+- **Ran:** a scan of every committed file for your email addresses, your name, the other project names on the disk, the other GitHub account names, key and token patterns, and the user folder. Nothing is left except the scan's own search pattern, which appears as text in the AI log.
+- **Ran:** GitHub confirms the repository is private and on the main branch. I used the big-crazy-robot login only for these commands; your active GitHub account was not switched.
+- **Who else was touched:** the automatic session log, which is normally never edited. I replaced the email in it and merged the folder that carried your name into the big-crazy-robot one, as you asked.
+- **This is wrong if** a reviewer who clones the repo and adds the data cannot reproduce the score table from the saved results.
+Two things you should know:
+- **Your Gmail address is in the commit's author field.** That is the identity you told me to set, and invited reviewers can see it. It is not in any file.
+- **The AI log is a snapshot.** It ends just before the commit, so this last exchange is not in it.
+**Left to do**
+- **Reviewer access.** The repo is private, so nobody at the studio can open it yet. Next: I invite them once I have their GitHub usernames, or you send a zip instead.
+- **Your words in the README.** The section on how AI tools were used is still my draft and is marked as such. Next: you edit it, and I commit and push the change.
+- **Reply email.** The submission is a reply to the recruiter's thread with the repo link, the cards and the README. Next: I can draft it for you to send.
+- **Tracker.** Six tasks are marked resolved and wait for you to close them.
+**What I need from you**
+1. **How do the reviewers get in?**
+   - (a, recommended) give me their GitHub usernames and I invite them as read-only collaborators;
+   - (b) I build a zip of the repository for you to attach to the email;
+   - (c) both.
+2. **The commit email.**
+   - (a, recommended) leave it; it is the address you chose;
+   - (b) I rewrite the single commit with GitHub's no-reply address and force-push. This is safe now because nobody else has cloned it, but I need you to say so explicitly.
+
+════════════════════════════════════════════════════════════
+
+prompt:
+Make the repository public 2а
+
