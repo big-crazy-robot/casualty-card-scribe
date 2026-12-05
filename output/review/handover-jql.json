@@ -1,0 +1,9 @@
+{
+  "warnings": [],
+  "disagreements": [
+    "First responder's last four: transcripts read \"two two two N static five\" / \"222 and static at 5\"; took 2225, treating \"N static\" / \"and static\" as radio static between the digits.",
+    "Battle roster given as Mike Tango 7703 (spoken \"seven seven zero three\" in two transcripts, 7703 in the third); no disagreement on the digits."
+  ],
+  "dropped": [],
+  "problems": []
+}

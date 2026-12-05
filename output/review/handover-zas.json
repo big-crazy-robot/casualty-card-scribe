@@ -1,0 +1,9 @@
+{
+  "warnings": [],
+  "disagreements": [
+    "TXA time: elevenlabs and openai say 0750, assemblyai says 0753; took 0750 as two of three agree and it matches the obs time.",
+    "Unit: transcripts agree on 2 Squadron RAF Regiment."
+  ],
+  "dropped": [],
+  "problems": []
+}

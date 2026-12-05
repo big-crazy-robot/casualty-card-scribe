@@ -1,0 +1,14 @@
+{
+  "warnings": [],
+  "disagreements": [
+    "Unit: all three transcripts give 1 Royal Gurkha Rifles.",
+    "Evac: 'Cat A' in one transcript was heard as 'Cat on' in others and as a tourniquet (CAT on left arm at 1342), so evac is taken from 'Priority', which all three say.",
+    "Fentanyl dose: speaker corrected 400 to 800 mcg (whole lozenge), so 800 mcg OTFC was taken.",
+    "BP: 124/80 taken from the first and third transcripts; the second ('PP one T four') is garbled.",
+    "Pulse site: 'radial' from the first and third; the second reads 'regular', which is likely a mishearing.",
+    "First responder name: 'Guru'/'Gurung'/'Football Girl' read as Gurung (a Gurkha surname); 'Rudge'/'Raj'/'right' read as Raj.",
+    "First responder last four: the three readings are 4805 01, 92501 and 12501. Two agree on ending 2501, so 2501 was taken, though this is uncertain."
+  ],
+  "dropped": [],
+  "problems": []
+}

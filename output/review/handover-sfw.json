@@ -1,0 +1,11 @@
+{
+  "warnings": [],
+  "disagreements": [
+    "Last four: ElevenLabs 'two seven seven one two para' and AssemblyAI '27712 Para' vs OpenAI '2771, 2 para'; the unit is 2 Para and last four is 2771, with the '2' belonging to '2 Para'.",
+    "Injury site: ElevenLabs 'left knee' vs OpenAI and AssemblyAI 'left thigh'; took left thigh as two transcripts agree and it fits the repeated 'right thigh' through and through.",
+    "CAT time: OpenAI 0508 vs ElevenLabs and AssemblyAI 0518; took 0518 as two agree and it follows the injury time of 0515.",
+    "Time of injury corrected from 0505 to 0515 by the speaker."
+  ],
+  "dropped": [],
+  "problems": []
+}

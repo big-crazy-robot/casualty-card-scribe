@@ -1,0 +1,52 @@
+{
+  "disagreements": [
+    "Time of tourniquet: only ElevenLabs gives 1715; the other two cut off or garbled that part (AssemblyAI says 'impossible to see'). Took 1715 as the answer to 'Say again time of tourniquet'.",
+    "Evac category: only ElevenLabs gives 'Category A' (urgent); the other two end at 'EVAC category' with no answer. Took urgent.",
+    "Tourniquet site: ElevenLabs and AssemblyAI both say left leg; OpenAI says 'junctional', which is probably a mishearing. Took left leg.",
+    "Injuries: ElevenLabs 'arm, possible 2' is unclear and not supported by the other transcripts, so no arm injury was recorded."
+  ],
+  "casualty_surname": "",
+  "casualty_first_name": "",
+  "last4": "",
+  "battle_roster": "",
+  "gender": "",
+  "service": "",
+  "unit": "",
+  "allergies": "",
+  "date": "",
+  "time_of_injury": "",
+  "evac": "urgent",
+  "mechanisms": [
+    "ied"
+  ],
+  "mechanism_other_text": "",
+  "injuries": [
+    {
+      "location": "left leg",
+      "description": "injury, tourniquet applied",
+      "body_part": "whole leg",
+      "side": "left",
+      "quote": "Left leg."
+    }
+  ],
+  "tourniquets": [
+    {
+      "site": "left_leg",
+      "type": "",
+      "time": "1715",
+      "quote": "Left leg. Tourniquet applied."
+    }
+  ],
+  "vitals": [],
+  "treatments": [],
+  "dressing_other_type": "",
+  "hypothermia_prevention_type": "",
+  "medications": [],
+  "other_notes": [
+    "possible arm injury, unclear",
+    "signs not heard in transcripts"
+  ],
+  "first_responder_surname": "",
+  "first_responder_first_name": "",
+  "first_responder_last4": ""
+}

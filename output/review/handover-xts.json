@@ -1,0 +1,11 @@
+{
+  "warnings": [],
+  "disagreements": [
+    "Vehicle: elevenlabs and assemblyai say \"coyote\" (a real vehicle, Coyote), openai says \"car\"; took Coyote rollover.",
+    "Ketamine time: elevenlabs \"sixteen Bruce\", openai \"sixteen oh two\", assemblyai \"16:00\"; \"oh two\" fits the garbled \"Bruce\"/\"zero two\" best, taken as 1602.",
+    "Ketamine route: elevenlabs and assemblyai say \"in\", openai says \"IN\"; taken as IN (intranasal).",
+    "Ketamine dose: transcripts say 30 mg, then a read-back of \"13 mg\" followed by \"negative, 30 mg\", so the correction confirms 30 mg."
+  ],
+  "dropped": [],
+  "problems": []
+}

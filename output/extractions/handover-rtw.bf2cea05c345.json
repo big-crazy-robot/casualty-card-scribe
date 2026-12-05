@@ -1,0 +1,69 @@
+{
+  "disagreements": [
+    "Obs time: ElevenLabs 'fifteen while' and AssemblyAI '15/0' are garbled; OpenAI 'fifteen oh five' fits the sequence after 1450, so 1505 was taken.",
+    "Unit: transcripts differ on '27 Regiment RLC' vs 'twenty-seven, regiment RLC'; taken as 27 Regiment RLC.",
+    "Callsign 'two-one Alpha' is the sender's callsign; no first responder name given."
+  ],
+  "casualty_surname": "Green",
+  "casualty_first_name": "Hannah",
+  "last4": "3990",
+  "battle_roster": "",
+  "gender": "F",
+  "service": "Army",
+  "unit": "27 Regiment RLC",
+  "allergies": "",
+  "date": "",
+  "time_of_injury": "1450",
+  "evac": "routine",
+  "mechanisms": [
+    "mvc"
+  ],
+  "mechanism_other_text": "",
+  "injuries": [
+    {
+      "location": "forehead",
+      "description": "head wound",
+      "body_part": "forehead",
+      "side": "none",
+      "quote": "She's got a head wound, forehead"
+    },
+    {
+      "location": "left wrist",
+      "description": "probable fracture",
+      "body_part": "wrist",
+      "side": "left",
+      "quote": "she's holding her left wrist, probably broken"
+    }
+  ],
+  "tourniquets": [],
+  "vitals": [
+    {
+      "time": "1505",
+      "pulse_rate": "92",
+      "pulse_site": "radial",
+      "bp_systolic": "130",
+      "bp_diastolic": "84",
+      "resp_rate": "18",
+      "spo2": "98",
+      "avpu": "A",
+      "pain": "5",
+      "quote": "pulse ninety-two, radial, BP one thirty over eighty-four, resps eighteen, sats ninety-eight. Alert, pain about five"
+    }
+  ],
+  "treatments": [
+    "dressing_pressure",
+    "splint",
+    "combat_pill_pack"
+  ],
+  "dressing_other_type": "",
+  "hypothermia_prevention_type": "",
+  "medications": [],
+  "other_notes": [
+    "MAN truck went into ditch",
+    "passenger",
+    "SAM splint on left wrist"
+  ],
+  "first_responder_surname": "",
+  "first_responder_first_name": "",
+  "first_responder_last4": ""
+}

@@ -1,0 +1,76 @@
+{
+  "disagreements": [
+    "Pulse: ElevenLabs says 'one-sixty', OpenAI says 116, AssemblyAI says '1 to 16'; took 116 as two transcripts support it (one one six).",
+    "Last four: ElevenLabs 'seven nuro zero seven', OpenAI 'seven zero zero seven', AssemblyAI '7 neuro 07'; 'nuro'/'neuro' is a mishearing of 'zero', so took 7007.",
+    "Second tourniquet was said then retracted ('no, we didn't need a second one'); only the right leg CAT recorded.",
+    "Date not said, left blank."
+  ],
+  "casualty_surname": "Young",
+  "casualty_first_name": "Chloe",
+  "last4": "7007",
+  "battle_roster": "",
+  "gender": "F",
+  "service": "Army",
+  "unit": "1 Rifles",
+  "allergies": "",
+  "date": "",
+  "time_of_injury": "1010",
+  "evac": "urgent",
+  "mechanisms": [
+    "landmine"
+  ],
+  "mechanism_other_text": "",
+  "injuries": [
+    {
+      "location": "right foot",
+      "description": "badly damaged, heavy bleeding",
+      "body_part": "foot",
+      "side": "right",
+      "quote": "Right foot's badly damaged."
+    }
+  ],
+  "tourniquets": [
+    {
+      "site": "right_leg",
+      "type": "CAT",
+      "time": "1012",
+      "quote": "We've got a CAT on the right leg, ten twelve"
+    }
+  ],
+  "vitals": [
+    {
+      "time": "1020",
+      "pulse_rate": "116",
+      "pulse_site": "radial",
+      "bp_systolic": "108",
+      "bp_diastolic": "70",
+      "resp_rate": "24",
+      "spo2": "96",
+      "avpu": "A",
+      "pain": "10",
+      "quote": "Obs at 10:20, pulse 116 radial, BP 108 over 70"
+    }
+  ],
+  "treatments": [],
+  "dressing_other_type": "",
+  "hypothermia_prevention_type": "",
+  "medications": [
+    {
+      "category": "other",
+      "name": "TXA",
+      "dose": "2 g",
+      "route": "IV",
+      "time": "1025",
+      "quote": "2 grams TXA, IV at 10:25"
+    }
+  ],
+  "other_notes": [
+    "pressure plate landmine",
+    "patrol out about three hours",
+    "from patrol base four",
+    "B Company"
+  ],
+  "first_responder_surname": "",
+  "first_responder_first_name": "",
+  "first_responder_last4": ""
+}

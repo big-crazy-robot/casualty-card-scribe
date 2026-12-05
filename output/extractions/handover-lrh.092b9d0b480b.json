@@ -1,0 +1,87 @@
+{
+  "disagreements": [
+    "Unit: elevenlabs and assemblyai give \"One Rifles\"/\"1 Rifles\"; openai heard \"one light wheels\" - taken as 1 Rifles.",
+    "Morphine time: elevenlabs says 02.35, openai and assemblyai say 02.25 - taken 0225 (majority, and after the 0220 vitals).",
+    "Moxifloxacin time: elevenlabs and openai say 02.30, assemblyai says 0830 - taken 0230 (majority, fits the time order).",
+    "Resp rate: elevenlabs \"ResPs 18\" and assemblyai \"resp is 18\"; openai \"GCS 18\" - taken as respiratory rate 18 (GCS cannot be 18).",
+    "AVPU: assemblyai \"low Alert\" vs others \"alert\" - taken A.",
+    "Date: \"firmst November 2026\" - taken as 1 November 2026."
+  ],
+  "casualty_surname": "Okafor",
+  "casualty_first_name": "Grace",
+  "last4": "5512",
+  "battle_roster": "",
+  "gender": "F",
+  "service": "Army",
+  "unit": "1 Rifles",
+  "allergies": "penicillin",
+  "date": "01-NOV-26",
+  "time_of_injury": "0210",
+  "evac": "priority",
+  "mechanisms": [
+    "fall"
+  ],
+  "mechanism_other_text": "",
+  "injuries": [
+    {
+      "location": "left lower leg",
+      "description": "open fracture",
+      "body_part": "lower leg",
+      "side": "left",
+      "quote": "open fracture of the left lower leg"
+    },
+    {
+      "location": "scalp",
+      "description": "laceration",
+      "body_part": "scalp",
+      "side": "none",
+      "quote": "laceration to the scalp"
+    }
+  ],
+  "tourniquets": [],
+  "vitals": [
+    {
+      "time": "0220",
+      "pulse_rate": "96",
+      "pulse_site": "radial",
+      "bp_systolic": "134",
+      "bp_diastolic": "86",
+      "resp_rate": "18",
+      "spo2": "98",
+      "avpu": "A",
+      "pain": "8",
+      "quote": "Signs at 02.20, radial pulse 96, BP 134 over 86, ResPs 18, sats 98, alert, pain 8 out of 10."
+    }
+  ],
+  "treatments": [
+    "dressing_pressure",
+    "dressing_other",
+    "splint"
+  ],
+  "dressing_other_type": "left leg dressing",
+  "hypothermia_prevention_type": "",
+  "medications": [
+    {
+      "category": "analgesic",
+      "name": "morphine",
+      "dose": "10 mg",
+      "route": "IM",
+      "time": "0225",
+      "quote": "morphine 10 milligrams IM at 02.25"
+    },
+    {
+      "category": "antibiotic",
+      "name": "moxifloxacin",
+      "dose": "400 mg",
+      "route": "PO",
+      "time": "0230",
+      "quote": "moxifloxacin 400 milligrams by mouth at 02.30"
+    }
+  ],
+  "other_notes": [
+    "fall from height approx 4 m off sangar wall"
+  ],
+  "first_responder_surname": "Ryan",
+  "first_responder_first_name": "Megan",
+  "first_responder_last4": "6741"
+}

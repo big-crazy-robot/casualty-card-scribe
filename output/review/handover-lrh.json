@@ -1,0 +1,13 @@
+{
+  "warnings": [],
+  "disagreements": [
+    "Unit: elevenlabs and assemblyai give \"One Rifles\"/\"1 Rifles\"; openai heard \"one light wheels\" - taken as 1 Rifles.",
+    "Morphine time: elevenlabs says 02.35, openai and assemblyai say 02.25 - taken 0225 (majority, and after the 0220 vitals).",
+    "Moxifloxacin time: elevenlabs and openai say 02.30, assemblyai says 0830 - taken 0230 (majority, fits the time order).",
+    "Resp rate: elevenlabs \"ResPs 18\" and assemblyai \"resp is 18\"; openai \"GCS 18\" - taken as respiratory rate 18 (GCS cannot be 18).",
+    "AVPU: assemblyai \"low Alert\" vs others \"alert\" - taken A.",
+    "Date: \"firmst November 2026\" - taken as 1 November 2026."
+  ],
+  "dropped": [],
+  "problems": []
+}

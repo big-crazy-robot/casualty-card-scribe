@@ -1,0 +1,10 @@
+{
+  "warnings": [],
+  "disagreements": [
+    "Time of wounding: speaker said six fifteen then corrected to six fifty (\"Wait, correction, six fifty\"; other transcripts render it \"weight correction\"); took 0650.",
+    "TXA route: ElevenLabs heard \"TXA-V\", AssemblyAI \"TXA feed\", OpenAI \"TXA\"; read as TXA IV, though the route is not clearly said.",
+    "Unit: all transcripts give \"One Rifles\" / \"1 rifles\"; written as 1 Rifles."
+  ],
+  "dropped": [],
+  "problems": []
+}

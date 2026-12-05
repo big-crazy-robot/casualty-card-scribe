@@ -1,0 +1,9 @@
+{
+  "warnings": [],
+  "disagreements": [
+    "Transcript 1 has 'CRA' after Hogan where the other two have 'Sierra'; it is not a field on the card, so it was not recorded.",
+    "Casualty last four 6604 in all three; responder last four 4772 in all three."
+  ],
+  "dropped": [],
+  "problems": []
+}

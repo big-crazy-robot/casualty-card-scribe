@@ -1,0 +1,78 @@
+{
+  "disagreements": [
+    "Unit: all three transcripts give 1 Royal Gurkha Rifles.",
+    "Evac: 'Cat A' in one transcript was heard as 'Cat on' in others and as a tourniquet (CAT on left arm at 1342), so evac is taken from 'Priority', which all three say.",
+    "Fentanyl dose: speaker corrected 400 to 800 mcg (whole lozenge), so 800 mcg OTFC was taken.",
+    "BP: 124/80 taken from the first and third transcripts; the second ('PP one T four') is garbled.",
+    "Pulse site: 'radial' from the first and third; the second reads 'regular', which is likely a mishearing.",
+    "First responder name: 'Guru'/'Gurung'/'Football Girl' read as Gurung (a Gurkha surname); 'Rudge'/'Raj'/'right' read as Raj.",
+    "First responder last four: the three readings are 4805 01, 92501 and 12501. Two agree on ending 2501, so 2501 was taken, though this is uncertain."
+  ],
+  "casualty_surname": "Fortune",
+  "casualty_first_name": "Ben",
+  "last4": "4242",
+  "battle_roster": "",
+  "gender": "M",
+  "service": "Army",
+  "unit": "1 Royal Gurkha Rifles",
+  "allergies": "",
+  "date": "",
+  "time_of_injury": "1340",
+  "evac": "priority",
+  "mechanisms": [
+    "gsw"
+  ],
+  "mechanism_other_text": "",
+  "injuries": [
+    {
+      "location": "left forearm",
+      "description": "GSW, entry and exit wound",
+      "body_part": "forearm",
+      "side": "left",
+      "quote": "shot through the left forearm too"
+    }
+  ],
+  "tourniquets": [
+    {
+      "site": "left_arm",
+      "type": "CAT",
+      "time": "1342",
+      "quote": "Cat A on left arm at thirteen forty-two"
+    }
+  ],
+  "vitals": [
+    {
+      "time": "1355",
+      "pulse_rate": "104",
+      "pulse_site": "radial",
+      "bp_systolic": "124",
+      "bp_diastolic": "80",
+      "resp_rate": "20",
+      "spo2": "98",
+      "avpu": "A",
+      "pain": "5",
+      "quote": "Pulse one oh four for now, radial. BP one two four over eighty. Resps twenty. Sats ninety-eight. Alert, pain five."
+    }
+  ],
+  "treatments": [
+    "combat_pill_pack"
+  ],
+  "dressing_other_type": "",
+  "hypothermia_prevention_type": "",
+  "medications": [
+    {
+      "category": "analgesic",
+      "name": "fentanyl",
+      "dose": "800 mcg",
+      "route": "OTFC",
+      "time": "1350",
+      "quote": "fentanyl for four hundred micrograms. No, eight hundred, the whole lozenge at thirteen fifty"
+    }
+  ],
+  "other_notes": [
+    "two wounds, entry and exit"
+  ],
+  "first_responder_surname": "Gurung",
+  "first_responder_first_name": "Raj",
+  "first_responder_last4": "2501"
+}

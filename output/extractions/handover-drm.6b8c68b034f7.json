@@ -1,0 +1,76 @@
+{
+  "disagreements": [],
+  "casualty_surname": "Brown",
+  "casualty_first_name": "Tom",
+  "last4": "8021",
+  "battle_roster": "",
+  "gender": "M",
+  "service": "Army",
+  "unit": "3 Para",
+  "allergies": "",
+  "date": "02-NOV-26",
+  "time_of_injury": "1330",
+  "evac": "priority",
+  "mechanisms": [
+    "grenade"
+  ],
+  "mechanism_other_text": "",
+  "injuries": [
+    {
+      "location": "left forearm",
+      "description": "fragmentation wound",
+      "body_part": "forearm",
+      "side": "left",
+      "quote": "Injuries are fragmentation wounds to the left forearm, the left flank and the left side of the face."
+    },
+    {
+      "location": "left flank",
+      "description": "fragmentation wound",
+      "body_part": "flank",
+      "side": "left",
+      "quote": "Injuries are fragmentation wounds to the left forearm, the left flank and the left side of the face."
+    },
+    {
+      "location": "left side of face",
+      "description": "fragmentation wound",
+      "body_part": "cheek",
+      "side": "left",
+      "quote": "Injuries are fragmentation wounds to the left forearm, the left flank and the left side of the face."
+    }
+  ],
+  "tourniquets": [],
+  "vitals": [
+    {
+      "time": "1345",
+      "pulse_rate": "110",
+      "pulse_site": "radial",
+      "bp_systolic": "120",
+      "bp_diastolic": "70",
+      "resp_rate": "22",
+      "spo2": "96",
+      "avpu": "A",
+      "pain": "7",
+      "quote": "OBS at thirteen forty-five, radial pulse one hundred and ten, BP one hundred and twenty over seventy, Resps twenty-two, sats ninety-six, alert, pain seven."
+    }
+  ],
+  "treatments": [
+    "dressing_pressure",
+    "eye_shield_left"
+  ],
+  "dressing_other_type": "",
+  "hypothermia_prevention_type": "",
+  "medications": [
+    {
+      "category": "analgesic",
+      "name": "fentanyl",
+      "dose": "800 mcg",
+      "route": "OTFC",
+      "time": "1340",
+      "quote": "fentanyl lozenge eight hundred micrograms at thirteen forty"
+    }
+  ],
+  "other_notes": [],
+  "first_responder_surname": "",
+  "first_responder_first_name": "",
+  "first_responder_last4": ""
+}

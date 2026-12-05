@@ -1,0 +1,12 @@
+{
+  "warnings": [],
+  "disagreements": [
+    "Time of wounding: ElevenLabs and OpenAI say 1110, AssemblyAI says 11:20 (the same time as the blood). Took 1110 because two of three agree.",
+    "First responder: ElevenLabs and OpenAI give 'Reese, Owen' (surname, first name); AssemblyAI gives 'Rhys Owen'. Took surname Reese, first name Owen.",
+    "Tourniquet times of 1102 and 1106 are earlier than the stated time of wounding (1110). All three transcripts agree on them, so they are recorded as said."
+  ],
+  "dropped": [],
+  "problems": [
+    "tq_right_leg_time: a second tourniquet on this limb says '1106', card keeps '1102'"
+  ]
+}

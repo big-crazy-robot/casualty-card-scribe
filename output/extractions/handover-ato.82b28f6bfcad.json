@@ -1,0 +1,60 @@
+{
+  "disagreements": [
+    "Tourniquet time: elevenlabs and assemblyai say 10:12, openai heard \"Cat A on T1-12\"; took 1012 as two transcripts agree and it fits \"CAT on at\".",
+    "\"Cat\" taken as Combat Application Tourniquet (CAT), not an evacuation category; evacuation category taken as urgent as said."
+  ],
+  "casualty_surname": "",
+  "casualty_first_name": "",
+  "last4": "",
+  "battle_roster": "",
+  "gender": "",
+  "service": "",
+  "unit": "",
+  "allergies": "",
+  "date": "",
+  "time_of_injury": "",
+  "evac": "urgent",
+  "mechanisms": [
+    "gsw"
+  ],
+  "mechanism_other_text": "",
+  "injuries": [
+    {
+      "location": "right thigh",
+      "description": "GSW",
+      "body_part": "thigh",
+      "side": "right",
+      "quote": "GSW right thigh"
+    }
+  ],
+  "tourniquets": [
+    {
+      "site": "right_leg",
+      "type": "CAT",
+      "time": "1012",
+      "quote": "CAT on at 10:12"
+    }
+  ],
+  "vitals": [
+    {
+      "time": "",
+      "pulse_rate": "120",
+      "pulse_site": "",
+      "bp_systolic": "",
+      "bp_diastolic": "",
+      "resp_rate": "",
+      "spo2": "",
+      "avpu": "",
+      "pain": "",
+      "quote": "pulse 120"
+    }
+  ],
+  "treatments": [],
+  "dressing_other_type": "",
+  "hypothermia_prevention_type": "",
+  "medications": [],
+  "other_notes": [],
+  "first_responder_surname": "",
+  "first_responder_first_name": "",
+  "first_responder_last4": ""
+}

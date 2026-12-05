@@ -1,0 +1,46 @@
+{
+  "disagreements": [
+    "'about fifteen U' / 'about fifteen' / 'about 15U' after 'blast at the market': likely a garbled time or distance; not stated clearly as a time of injury, so time_of_injury left blank"
+  ],
+  "casualty_surname": "",
+  "casualty_first_name": "",
+  "last4": "",
+  "battle_roster": "",
+  "gender": "M",
+  "service": "",
+  "unit": "",
+  "allergies": "",
+  "date": "",
+  "time_of_injury": "",
+  "evac": "",
+  "mechanisms": [
+    "other"
+  ],
+  "mechanism_other_text": "blast",
+  "injuries": [
+    {
+      "location": "both legs",
+      "description": "multiple fragment wounds",
+      "body_part": "whole leg",
+      "side": "both",
+      "quote": "Multiple fragment wounds to both legs."
+    }
+  ],
+  "tourniquets": [],
+  "vitals": [],
+  "treatments": [
+    "dressing_pressure"
+  ],
+  "dressing_other_type": "",
+  "hypothermia_prevention_type": "",
+  "medications": [],
+  "other_notes": [
+    "local national, adult",
+    "caught in blast at the market",
+    "no obs yet",
+    "no name, no ID"
+  ],
+  "first_responder_surname": "",
+  "first_responder_first_name": "",
+  "first_responder_last4": ""
+}

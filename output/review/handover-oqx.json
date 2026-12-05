@@ -1,0 +1,11 @@
+{
+  "warnings": [],
+  "disagreements": [
+    "Time of injury: elevenlabs and openai say 1615, assemblyai says 1650; took 1615 because 1650 would be after the tourniquet (1620) and fentanyl (1625).",
+    "Tourniquet time: a TQ time of 1602 was read back and corrected with 'Negative, 1620'; took 1620 in all transcripts.",
+    "Unit: 'One Irish Guards' / 'one Irish Guard' / '1 Irish Guards' all sound like the same unit; wrote 1 Irish Guards.",
+    "Fentanyl dose unit: 'mics', 'micrograms', 'mgs' all read as 800 mcg (lozenge dose)."
+  ],
+  "dropped": [],
+  "problems": []
+}

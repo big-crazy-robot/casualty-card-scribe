@@ -1,0 +1,11 @@
+{
+  "warnings": [],
+  "disagreements": [
+    "Battle roster: transcripts read 'six to one one nine', 'six zero one one nine' and '6-119'; a roster number has four digits, so VA6119 was taken from the clean reading.",
+    "Injury side: the speaker said 'left' then corrected to the right knee and right leg, so the injury and the tourniquet are recorded as right.",
+    "BP systolic: 126 in two transcripts and 120 in one; 126 taken.",
+    "Time of injury: 'twelve sill' / '12 zero' / '12-cell' is unclear, so it was left blank."
+  ],
+  "dropped": [],
+  "problems": []
+}

@@ -1,0 +1,10 @@
+{
+  "warnings": [],
+  "disagreements": [
+    "Time of injury: two transcripts say 2050, one says 2015. Obs were taken at 2020 and the handover is in time order, so an injury at 2050 is impossible; 2015 was taken.",
+    "Antibiotic: one transcript says paracetamol 1 g IV, two say ertapenem 1 g IV. Ertapenem fits a GSW to the abdomen and was taken.",
+    "Casualty first name: two transcripts say \"IMR\" and one says \"Imran\". Imran was taken."
+  ],
+  "dropped": [],
+  "problems": []
+}

@@ -1,0 +1,61 @@
+{
+  "disagreements": [
+    "Resp rate: first transcript 'RSPS', others 'resps'/'Resp's' - all read as respiratory rate 28",
+    "Time of injury and obs times written as words in one transcript and digits in others - same values (2240, 2248)"
+  ],
+  "casualty_surname": "Fraser",
+  "casualty_first_name": "Kirsty",
+  "last4": "3030",
+  "battle_roster": "",
+  "gender": "F",
+  "service": "Royal Marines",
+  "unit": "40 Commando",
+  "allergies": "",
+  "date": "",
+  "time_of_injury": "2240",
+  "evac": "urgent",
+  "mechanisms": [
+    "gsw"
+  ],
+  "mechanism_other_text": "",
+  "injuries": [
+    {
+      "location": "left shoulder blade",
+      "description": "GSW entry, no exit seen",
+      "body_part": "shoulder blade",
+      "side": "left",
+      "quote": "Entry left shoulder blade."
+    }
+  ],
+  "tourniquets": [],
+  "vitals": [
+    {
+      "time": "2248",
+      "pulse_rate": "124",
+      "pulse_site": "radial",
+      "bp_systolic": "",
+      "bp_diastolic": "",
+      "resp_rate": "28",
+      "spo2": "91",
+      "avpu": "V",
+      "pain": "",
+      "quote": "OBS at twenty-two forty-eight. Pulse is one hundred and twenty-four radial. RSPS twenty-eight. Sats, sats ninety-one. She's responding to voice."
+    }
+  ],
+  "treatments": [
+    "airway_npa",
+    "breathing_chest_seal",
+    "breathing_o2"
+  ],
+  "dressing_other_type": "",
+  "hypothermia_prevention_type": "",
+  "medications": [],
+  "other_notes": [
+    "snoring",
+    "chest seal on back left side",
+    "BP not taken yet"
+  ],
+  "first_responder_surname": "",
+  "first_responder_first_name": "",
+  "first_responder_last4": ""
+}

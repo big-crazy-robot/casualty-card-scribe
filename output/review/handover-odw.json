@@ -1,0 +1,12 @@
+{
+  "warnings": [],
+  "disagreements": [
+    "Pulse at 0625: elevenlabs heard 108, the other two heard 128; took 128 as the majority reading.",
+    "Unit: elevenlabs heard 'forty-five commander', the others '45 Commando'; took 45 Commando (Royal Marines).",
+    "Second set: assemblyai wrote 'SpO2 26' but the other two transcripts give resp rate 26 followed by sats 92; took resp rate 26.",
+    "Chest seal was said then retracted (ran out of seals); recorded as pressure dressing only.",
+    "Casualty surname: openai 'scribble bell' is a mishearing of 'Corporal Bell'; took Bell."
+  ],
+  "dropped": [],
+  "problems": []
+}

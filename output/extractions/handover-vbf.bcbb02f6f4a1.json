@@ -1,0 +1,64 @@
+{
+  "disagreements": [
+    "Side of the amputated leg: elevenlabs says \"left leg's gone above the knee\", openai says \"Right leg\", assemblyai says \"Right, left leg\" (a self-correction to left). Took left, since two transcripts show \"left\" and the speaker appears to correct to it.",
+    "\"MERT\" heard as \"mart\" in assemblyai; taken as MERT (medical emergency response team)."
+  ],
+  "casualty_surname": "Morgan",
+  "casualty_first_name": "Lewis",
+  "last4": "",
+  "battle_roster": "",
+  "gender": "M",
+  "service": "",
+  "unit": "",
+  "allergies": "",
+  "date": "",
+  "time_of_injury": "1722",
+  "evac": "urgent",
+  "mechanisms": [
+    "ied"
+  ],
+  "mechanism_other_text": "",
+  "injuries": [
+    {
+      "location": "left leg above knee",
+      "description": "traumatic amputation",
+      "body_part": "leg above knee",
+      "side": "left",
+      "quote": "left leg's gone above the knee"
+    }
+  ],
+  "tourniquets": [
+    {
+      "site": "left_leg",
+      "type": "CAT",
+      "time": "1724",
+      "quote": "I've got a, a CAT on it high and tight. Seventeen twenty-four."
+    }
+  ],
+  "vitals": [
+    {
+      "time": "1724",
+      "pulse_rate": "140",
+      "pulse_site": "carotid",
+      "bp_systolic": "",
+      "bp_diastolic": "",
+      "resp_rate": "30",
+      "spo2": "",
+      "avpu": "P",
+      "pain": "",
+      "quote": "He's only responding to pain."
+    }
+  ],
+  "treatments": [],
+  "dressing_other_type": "",
+  "hypothermia_prevention_type": "",
+  "medications": [],
+  "other_notes": [
+    "last four unknown",
+    "pulse thready",
+    "MERT requested"
+  ],
+  "first_responder_surname": "",
+  "first_responder_first_name": "",
+  "first_responder_last4": ""
+}

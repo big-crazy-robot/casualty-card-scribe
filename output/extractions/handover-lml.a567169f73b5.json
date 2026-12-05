@@ -1,0 +1,52 @@
+{
+  "disagreements": [
+    "Time found given as 'zero two point fifteen' in one transcript and 02:15 in the others; read as 0215 and recorded in vitals time only as the time of observation is not stated, so left blank."
+  ],
+  "casualty_surname": "",
+  "casualty_first_name": "",
+  "last4": "",
+  "battle_roster": "",
+  "gender": "",
+  "service": "",
+  "unit": "",
+  "allergies": "",
+  "date": "",
+  "time_of_injury": "",
+  "evac": "",
+  "mechanisms": [],
+  "mechanism_other_text": "",
+  "injuries": [],
+  "tourniquets": [],
+  "vitals": [
+    {
+      "time": "",
+      "pulse_rate": "48",
+      "pulse_site": "carotid",
+      "bp_systolic": "",
+      "bp_diastolic": "",
+      "resp_rate": "6",
+      "spo2": "",
+      "avpu": "U",
+      "pain": "",
+      "quote": "Pulse 48, carotid. Breathing 6, snoring."
+    }
+  ],
+  "treatments": [
+    "airway_npa"
+  ],
+  "dressing_other_type": "",
+  "hypothermia_prevention_type": "",
+  "medications": [],
+  "other_notes": [
+    "unknown casualty, found unconscious in rubble",
+    "unsure if friendly force",
+    "no ID tags",
+    "time found 0215",
+    "snoring respirations",
+    "jaw thrust",
+    "no obvious bleeding"
+  ],
+  "first_responder_surname": "",
+  "first_responder_first_name": "",
+  "first_responder_last4": ""
+}

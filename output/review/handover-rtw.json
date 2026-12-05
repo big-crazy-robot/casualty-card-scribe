@@ -1,0 +1,10 @@
+{
+  "warnings": [],
+  "disagreements": [
+    "Obs time: ElevenLabs 'fifteen while' and AssemblyAI '15/0' are garbled; OpenAI 'fifteen oh five' fits the sequence after 1450, so 1505 was taken.",
+    "Unit: transcripts differ on '27 Regiment RLC' vs 'twenty-seven, regiment RLC'; taken as 27 Regiment RLC.",
+    "Callsign 'two-one Alpha' is the sender's callsign; no first responder name given."
+  ],
+  "dropped": [],
+  "problems": []
+}

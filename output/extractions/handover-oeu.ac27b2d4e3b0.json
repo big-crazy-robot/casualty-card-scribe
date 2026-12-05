@@ -1,0 +1,68 @@
+{
+  "disagreements": [
+    "Surname heard as 'Hart' (elevenlabs, assemblyai) vs 'heart' (openai); 'Hart' is the name that fits.",
+    "Unit heard as 'signals debt' (elevenlabs) vs 'signals det' (openai, assemblyai); taken as Signals Det, a detachment, not a regiment name.",
+    "Pulse 'one hundredth' (elevenlabs) read as 100; the other two say 100.",
+    "First responder last four: elevenlabs 'four zero eight eight', openai '4 0 8 8', assemblyai '4088'; all agree on 4088.",
+    "Pulse site: elevenlabs and openai place 'radial' with the pulse; assemblyai puts 'Radial' just before 'last 4', but it still belongs to the pulse."
+  ],
+  "casualty_surname": "Hart",
+  "casualty_first_name": "Ellie",
+  "last4": "5822",
+  "battle_roster": "",
+  "gender": "F",
+  "service": "Army",
+  "unit": "Signals Det",
+  "allergies": "",
+  "date": "",
+  "time_of_injury": "",
+  "evac": "routine",
+  "mechanisms": [
+    "ied",
+    "burn"
+  ],
+  "mechanism_other_text": "",
+  "injuries": [
+    {
+      "location": "right arm",
+      "description": "superficial burn",
+      "body_part": "whole arm",
+      "side": "right",
+      "quote": "Burns to her right arm, superficial"
+    },
+    {
+      "location": "ears",
+      "description": "ringing ears, probable burst eardrums",
+      "body_part": "ear",
+      "side": "both",
+      "quote": "she's got ringing ears, probably burst eardrums"
+    }
+  ],
+  "tourniquets": [],
+  "vitals": [
+    {
+      "time": "1925",
+      "pulse_rate": "100",
+      "pulse_site": "radial",
+      "bp_systolic": "128",
+      "bp_diastolic": "80",
+      "resp_rate": "20",
+      "spo2": "98",
+      "avpu": "A",
+      "pain": "4",
+      "quote": "Obs at 19:25, pulse about 100 radial, last four, 5 8 2 2 I think. BP 128 over 80, resps 20, sats 98. Alert, pain 4"
+    }
+  ],
+  "treatments": [
+    "dressing_other"
+  ],
+  "dressing_other_type": "cling film",
+  "hypothermia_prevention_type": "",
+  "medications": [],
+  "other_notes": [
+    "vehicle IED blast"
+  ],
+  "first_responder_surname": "Lane",
+  "first_responder_first_name": "Becky",
+  "first_responder_last4": "4088"
+}

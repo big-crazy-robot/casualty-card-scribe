@@ -1,0 +1,86 @@
+{
+  "disagreements": [
+    "Unit: 'three ARM detachment' (ElevenLabs), 'ORI med detachment' (OpenAI) and 'REME detachment' (AssemblyAI) all sound like REME; taken as REME.",
+    "Last four for casualty: ElevenLabs 'nine nine three one' and others 9931 agree; ElevenLabs 'allow' read as 'alert' per the other two transcripts.",
+    "Medic last four: ElevenLabs 'seven zero three six' agrees with 7036.",
+    "Plasma-Lyte time: first said 2130, then corrected to 2135; 2135 taken.",
+    "AssemblyAI 'O2 sat: 21-28' is the obs time 2128, as in the other two transcripts."
+  ],
+  "casualty_surname": "Price",
+  "casualty_first_name": "Owen",
+  "last4": "9931",
+  "battle_roster": "",
+  "gender": "M",
+  "service": "Army",
+  "unit": "REME",
+  "allergies": "NKA",
+  "date": "29-OCT-26",
+  "time_of_injury": "2115",
+  "evac": "urgent",
+  "mechanisms": [
+    "burn"
+  ],
+  "mechanism_other_text": "",
+  "injuries": [
+    {
+      "location": "both forearms",
+      "description": "partial and full thickness burn",
+      "body_part": "forearm",
+      "side": "both",
+      "quote": "Partial and full thickness burns to both forearms and the front of the chest"
+    },
+    {
+      "location": "front of chest",
+      "description": "partial and full thickness burn",
+      "body_part": "chest",
+      "side": "none",
+      "quote": "Partial and full thickness burns to both forearms and the front of the chest"
+    }
+  ],
+  "tourniquets": [],
+  "vitals": [
+    {
+      "time": "2128",
+      "pulse_rate": "120",
+      "pulse_site": "radial",
+      "bp_systolic": "130",
+      "bp_diastolic": "85",
+      "resp_rate": "24",
+      "spo2": "96",
+      "avpu": "A",
+      "pain": "8",
+      "quote": "Obs at 21:28, radial pulse 120, BP 130 over 85, one liter of Plasma-Lyte 4 started at 21:30, resp rate 24, sats 96, alert, pain 8 out of 10"
+    }
+  ],
+  "treatments": [
+    "dressing_other",
+    "hypothermia_prevention"
+  ],
+  "dressing_other_type": "cling film",
+  "hypothermia_prevention_type": "blizzard blanket",
+  "medications": [
+    {
+      "category": "fluid",
+      "name": "Plasma-Lyte",
+      "dose": "1 L",
+      "route": "IV",
+      "time": "2135",
+      "quote": "Oh, the Plasma-Lyte went up at 21:35, not 21:30."
+    },
+    {
+      "category": "analgesic",
+      "name": "morphine",
+      "dose": "5 mg",
+      "route": "IV",
+      "time": "2132",
+      "quote": "morphine 5 milligrams IV at 21:32"
+    }
+  ],
+  "other_notes": [
+    "fuel fire while refueling the generator",
+    "burns approx 20% TBSA"
+  ],
+  "first_responder_surname": "Grant",
+  "first_responder_first_name": "Ali",
+  "first_responder_last4": "7036"
+}

@@ -1,0 +1,11 @@
+{
+  "warnings": [],
+  "disagreements": [
+    "Casualty first name: 'Sara' (elevenlabs, assemblyai) vs 'Sarah' (openai); took 'Sara' as two of three agree.",
+    "Casualty last four: 'six one three zero' / 6130 (elevenlabs, openai) vs '46130' (assemblyai, likely 'four' merged from 'last four'); took 6130.",
+    "First responder last four: 'eight one seven seven' / 8177 vs '48177' (assemblyai); took 8177 for same reason.",
+    "Resp rate: 'RR SPS twenty' and 're-SBS 20' are garbles of 'RR'; assemblyai 'resp 20'; took 20."
+  ],
+  "dropped": [],
+  "problems": []
+}

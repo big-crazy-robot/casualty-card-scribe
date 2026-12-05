@@ -1,0 +1,66 @@
+{
+  "disagreements": [
+    "Walker's last four: ElevenLabs 'four numeral six two', OpenAI 'four, numeral six two', AssemblyAI '4-Numor-6-2'; 'numeral' read as a misheard digit word, taken as 4 then 62 = 4062? Ambiguous; read as 'four zero six two' (numeral ~ 'nought') giving 4062.",
+    "Unit: all say '1 Scots' / 'one Scots'; taken as 1 Scots.",
+    "'Arms also soft tissue' (ElevenLabs), 'arms on' (OpenAI), 'arms also slightly numb' (AssemblyAI): taken as the left arm being numb is plausible but unclear; only recorded as unclear note.",
+    "Combat pill pack: ElevenLabs 'combat pill pack', others 'combat pill'; taken as combat pill pack."
+  ],
+  "casualty_surname": "Walker",
+  "casualty_first_name": "Liam",
+  "last4": "4062",
+  "battle_roster": "",
+  "gender": "M",
+  "service": "",
+  "unit": "1 Scots",
+  "allergies": "",
+  "date": "",
+  "time_of_injury": "1705",
+  "evac": "priority",
+  "mechanisms": [
+    "gsw"
+  ],
+  "mechanism_other_text": "",
+  "injuries": [
+    {
+      "location": "left upper arm",
+      "description": "GSW",
+      "body_part": "upper arm",
+      "side": "left",
+      "quote": "GSW left upper arm"
+    }
+  ],
+  "tourniquets": [
+    {
+      "site": "left_arm",
+      "type": "CAT",
+      "time": "1707",
+      "quote": "Tourniquet at seventeen oh seven left arm."
+    }
+  ],
+  "vitals": [
+    {
+      "time": "1712",
+      "pulse_rate": "112",
+      "pulse_site": "radial",
+      "bp_systolic": "124",
+      "bp_diastolic": "78",
+      "resp_rate": "20",
+      "spo2": "98",
+      "avpu": "A",
+      "pain": "6",
+      "quote": "OBS at seventeen twelve, radial pulse one twelve, BP one twenty-four over seventy-eight. He's alert."
+    }
+  ],
+  "treatments": [
+    "combat_pill_pack"
+  ],
+  "dressing_other_type": "",
+  "hypothermia_prevention_type": "",
+  "medications": [],
+  "other_notes": [
+    "arm possibly numb (unclear in transcripts)"
+  ],
+  "first_responder_surname": "Dunn",
+  "first_responder_first_name": "Ross",
+  "first_responder_last4": "3855"
+}

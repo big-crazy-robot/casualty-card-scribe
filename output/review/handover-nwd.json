@@ -1,0 +1,8 @@
+{
+  "warnings": [],
+  "disagreements": [
+    "'about fifteen U' / 'about fifteen' / 'about 15U' after 'blast at the market': likely a garbled time or distance; not stated clearly as a time of injury, so time_of_injury left blank"
+  ],
+  "dropped": [],
+  "problems": []
+}

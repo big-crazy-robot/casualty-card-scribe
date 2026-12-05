@@ -1,0 +1,80 @@
+{
+  "disagreements": [
+    "Casualty first name: elevenlabs 'Aoi', openai 'A or', assemblyai 'AOE'; took 'Aoi' as the most complete reading, uncertain spelling.",
+    "Unit: transcripts say 'Army One Regiment RMP'; taken as '1 Regiment RMP'.",
+    "Year: openai says 2024, elevenlabs and assemblyai say 2026; took 2026 (two of three agree).",
+    "Diastolic BP: elevenlabs and openai say 74, assemblyai says 76; took 74 (two of three agree).",
+    "Ketamine time: elevenlabs and openai say 2325, assemblyai says 2320; took 2325 (two of three agree).",
+    "First responder surname: Zayn / Zayid / Zain; took 'Zayn' from elevenlabs, uncertain spelling.",
+    "First responder last four: elevenlabs and openai say 1944, assemblyai 'last call 1944' agrees on the digits."
+  ],
+  "casualty_surname": "Murphy",
+  "casualty_first_name": "Aoi",
+  "last4": "7258",
+  "battle_roster": "",
+  "gender": "F",
+  "service": "Army",
+  "unit": "1 Regiment RMP",
+  "allergies": "",
+  "date": "31-OCT-26",
+  "time_of_injury": "2310",
+  "evac": "priority",
+  "mechanisms": [
+    "mvc"
+  ],
+  "mechanism_other_text": "",
+  "injuries": [
+    {
+      "location": "right femur",
+      "description": "suspected fracture",
+      "body_part": "thigh",
+      "side": "right",
+      "quote": "Suspected fractured right femur"
+    },
+    {
+      "location": "right forearm",
+      "description": "laceration",
+      "body_part": "forearm",
+      "side": "right",
+      "quote": "laceration to the right forearm"
+    }
+  ],
+  "tourniquets": [],
+  "vitals": [
+    {
+      "time": "2320",
+      "pulse_rate": "108",
+      "pulse_site": "radial",
+      "bp_systolic": "122",
+      "bp_diastolic": "74",
+      "resp_rate": "20",
+      "spo2": "97",
+      "avpu": "A",
+      "pain": "9",
+      "quote": "OBS at twenty-three twenty, radial pulse one zero eight, BP one twenty-two over seventy-four. Resps twenty, sats ninety-seven, alert, pain nine."
+    }
+  ],
+  "treatments": [
+    "dressing_pressure",
+    "splint"
+  ],
+  "dressing_other_type": "",
+  "hypothermia_prevention_type": "",
+  "medications": [
+    {
+      "category": "analgesic",
+      "name": "ketamine",
+      "dose": "20 mg",
+      "route": "IV",
+      "time": "2325",
+      "quote": "Correction, twenty milligrams IV at twenty-three twenty-five."
+    }
+  ],
+  "other_notes": [
+    "Jackal rollover",
+    "traction splint on right leg"
+  ],
+  "first_responder_surname": "Zayn",
+  "first_responder_first_name": "Ahmed",
+  "first_responder_last4": "1944"
+}

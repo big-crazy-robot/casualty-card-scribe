@@ -1,0 +1,9 @@
+{
+  "warnings": [],
+  "disagreements": [
+    "Side of the amputated leg: elevenlabs says \"left leg's gone above the knee\", openai says \"Right leg\", assemblyai says \"Right, left leg\" (a self-correction to left). Took left, since two transcripts show \"left\" and the speaker appears to correct to it.",
+    "\"MERT\" heard as \"mart\" in assemblyai; taken as MERT (medical emergency response team)."
+  ],
+  "dropped": [],
+  "problems": []
+}

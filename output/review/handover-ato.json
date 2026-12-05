@@ -1,0 +1,9 @@
+{
+  "warnings": [],
+  "disagreements": [
+    "Tourniquet time: elevenlabs and assemblyai say 10:12, openai heard \"Cat A on T1-12\"; took 1012 as two transcripts agree and it fits \"CAT on at\".",
+    "\"Cat\" taken as Combat Application Tourniquet (CAT), not an evacuation category; evacuation category taken as urgent as said."
+  ],
+  "dropped": [],
+  "problems": []
+}

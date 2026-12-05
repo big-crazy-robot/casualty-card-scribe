@@ -1,0 +1,63 @@
+{
+  "disagreements": [
+    "Time of injury: transcripts give 'twenty-one Solon' / '21 sewing' / '21 sewing', which is not a clear time, so it is left blank.",
+    "Unit: 'three Scott's' / 'three Scots' / 'Threescott' read as 3 Scots.",
+    "First responder name: 'Weed, Cal' vs 'lead cal' / 'Lead Cal'; two of three say Lead, so Lead, Cal taken. Last four 7420 (assemblyai '47420' read as garbled).",
+    "Sats: one transcript says '190', others 90 before the seal; 90 taken, with 94 after seal recorded as the current reading.",
+    "Evac: speaker wavered between priority and urgent and settled on 'I'd say urgent'."
+  ],
+  "casualty_surname": "Scott",
+  "casualty_first_name": "Ryan",
+  "last4": "5290",
+  "battle_roster": "",
+  "gender": "M",
+  "service": "",
+  "unit": "3 Scots",
+  "allergies": "NKA",
+  "date": "",
+  "time_of_injury": "",
+  "evac": "urgent",
+  "mechanisms": [
+    "grenade"
+  ],
+  "mechanism_other_text": "",
+  "injuries": [
+    {
+      "location": "left chest",
+      "description": "fragment wound, sucking chest wound",
+      "body_part": "chest",
+      "side": "left",
+      "quote": "He's taken a frag to the chest from a grenade"
+    }
+  ],
+  "tourniquets": [],
+  "vitals": [
+    {
+      "time": "",
+      "pulse_rate": "110",
+      "pulse_site": "radial",
+      "bp_systolic": "",
+      "bp_diastolic": "",
+      "resp_rate": "28",
+      "spo2": "94",
+      "avpu": "A",
+      "pain": "7",
+      "quote": "Pulse at 110 radial."
+    }
+  ],
+  "treatments": [
+    "breathing_chest_seal"
+  ],
+  "dressing_other_type": "",
+  "hypothermia_prevention_type": "",
+  "medications": [],
+  "other_notes": [
+    "vented chest seal applied to sucking wound",
+    "sats 90 before chest seal",
+    "BP not taken, no cuff",
+    "time of injury approx 21xx, unclear"
+  ],
+  "first_responder_surname": "Lead",
+  "first_responder_first_name": "Cal",
+  "first_responder_last4": "7420"
+}

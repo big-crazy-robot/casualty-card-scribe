@@ -1,0 +1,78 @@
+{
+  "disagreements": [
+    "Unit: transcripts read 'one lance' / '1 LANCS' / '1 Lance'; all sound like 1 Lancs, so 1 Lancs was taken.",
+    "Route of TXA: one transcript says 'TXA four', another 'TXA-4', the third 'TXA IV'; 'four' is a mishearing of 'IV', so IV was taken.",
+    "Pulse 28 was corrected by the speaker to resps 28; the pulse is 132."
+  ],
+  "casualty_surname": "Ward",
+  "casualty_first_name": "Josh",
+  "last4": "3141",
+  "battle_roster": "",
+  "gender": "M",
+  "service": "Army",
+  "unit": "1 Lancs",
+  "allergies": "",
+  "date": "02-NOV-26",
+  "time_of_injury": "0850",
+  "evac": "urgent",
+  "mechanisms": [
+    "gsw"
+  ],
+  "mechanism_other_text": "",
+  "injuries": [
+    {
+      "location": "left buttock",
+      "description": "GSW",
+      "body_part": "buttock",
+      "side": "left",
+      "quote": "GSW left buttock at oh eight fifty"
+    }
+  ],
+  "tourniquets": [],
+  "vitals": [
+    {
+      "time": "0855",
+      "pulse_rate": "132",
+      "pulse_site": "radial",
+      "bp_systolic": "96",
+      "bp_diastolic": "62",
+      "resp_rate": "28",
+      "spo2": "94",
+      "avpu": "V",
+      "pain": "9",
+      "quote": "Pulse is one hundred and thirty-two radial. BP ninety-six over sixty-two. Sats ninety-four. Response to voice. Pain nine."
+    },
+    {
+      "time": "0910",
+      "pulse_rate": "118",
+      "pulse_site": "radial",
+      "bp_systolic": "104",
+      "bp_diastolic": "68",
+      "resp_rate": "24",
+      "spo2": "96",
+      "avpu": "A",
+      "pain": "",
+      "quote": "Pulse one eighteen radial. BP one oh four over sixty-eight. Resps twenty-four. Sats ninety-six. Alert, urgent."
+    }
+  ],
+  "treatments": [
+    "dressing_hemostatic",
+    "dressing_pressure"
+  ],
+  "dressing_other_type": "",
+  "hypothermia_prevention_type": "",
+  "medications": [
+    {
+      "category": "other",
+      "name": "TXA",
+      "dose": "2 g",
+      "route": "IV",
+      "time": "0900",
+      "quote": "2 grams TXA IV at 0900"
+    }
+  ],
+  "other_notes": [],
+  "first_responder_surname": "Firth",
+  "first_responder_first_name": "Nina",
+  "first_responder_last4": "9226"
+}

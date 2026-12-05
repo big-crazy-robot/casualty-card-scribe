@@ -1,0 +1,78 @@
+{
+  "disagreements": [
+    "Transcript 1 has 'CRA' after Hogan where the other two have 'Sierra'; it is not a field on the card, so it was not recorded.",
+    "Casualty last four 6604 in all three; responder last four 4772 in all three."
+  ],
+  "casualty_surname": "Wright",
+  "casualty_first_name": "",
+  "last4": "6604",
+  "battle_roster": "",
+  "gender": "M",
+  "service": "",
+  "unit": "1 Royal Irish",
+  "allergies": "",
+  "date": "05-NOV-26",
+  "time_of_injury": "0530",
+  "evac": "urgent",
+  "mechanisms": [
+    "artillery",
+    "blunt"
+  ],
+  "mechanism_other_text": "",
+  "injuries": [
+    {
+      "location": "both legs",
+      "description": "crush injury",
+      "body_part": "whole leg",
+      "side": "both",
+      "quote": "Both legs crushed, left one badly deformed"
+    },
+    {
+      "location": "left leg",
+      "description": "badly deformed",
+      "body_part": "whole leg",
+      "side": "left",
+      "quote": "Both legs crushed, left one badly deformed"
+    }
+  ],
+  "tourniquets": [],
+  "vitals": [
+    {
+      "time": "0550",
+      "pulse_rate": "116",
+      "pulse_site": "radial",
+      "bp_systolic": "108",
+      "bp_diastolic": "70",
+      "resp_rate": "22",
+      "spo2": "95",
+      "avpu": "V",
+      "pain": "9",
+      "quote": "Obs at 0550: pulse 116, radial, BP 108 over 70, respirs 22, sats 95, response to voice, pain 9."
+    }
+  ],
+  "treatments": [
+    "splint",
+    "hypothermia_prevention"
+  ],
+  "dressing_other_type": "",
+  "hypothermia_prevention_type": "HPMK",
+  "medications": [
+    {
+      "category": "analgesic",
+      "name": "morphine",
+      "dose": "10 mg",
+      "route": "IM",
+      "time": "0558",
+      "quote": "morphine 10 milligrams IM at 0558"
+    }
+  ],
+  "other_notes": [
+    "building collapse, mortar round suspected, not confirmed",
+    "trapped under rubble approx 20 minutes",
+    "no big bleeding",
+    "both legs splinted"
+  ],
+  "first_responder_surname": "Hogan",
+  "first_responder_first_name": "",
+  "first_responder_last4": "4772"
+}

@@ -1,0 +1,80 @@
+{
+  "disagreements": [
+    "Battle roster: two transcripts give Delta Kilo 4091 (DK4091); one gives 'four zero nine oh one'. Took 4091 because two transcripts agree and a roster is two letters plus four digits.",
+    "Unit: 'two lungs', 'two LZ' and '2 Lance' sound like 2 Lancs, so wrote 2 Lancs.",
+    "Haemostatic: 'Celox' in two transcripts, 'C-locks' in one; took Celox, a haemostatic dressing.",
+    "TXA: 'TXA four' / 'TXA4' / 'TXA-4' in all three. Route was not clearly said, so left it blank."
+  ],
+  "casualty_surname": "",
+  "casualty_first_name": "",
+  "last4": "",
+  "battle_roster": "DK4091",
+  "gender": "M",
+  "service": "Army",
+  "unit": "2 Lancs",
+  "allergies": "",
+  "date": "05-NOV-26",
+  "time_of_injury": "1315",
+  "evac": "urgent",
+  "mechanisms": [
+    "ied"
+  ],
+  "mechanism_other_text": "",
+  "injuries": [
+    {
+      "location": "both thighs",
+      "description": "fragment wound",
+      "body_part": "thigh",
+      "side": "both",
+      "quote": "fragment wounds to both thighs and the groin"
+    },
+    {
+      "location": "groin",
+      "description": "fragment wound",
+      "body_part": "groin",
+      "side": "none",
+      "quote": "fragment wounds to both thighs and the groin"
+    }
+  ],
+  "tourniquets": [
+    {
+      "site": "right_leg",
+      "type": "CAT",
+      "time": "1317",
+      "quote": "CAT on the right thigh at one three one seven"
+    }
+  ],
+  "vitals": [
+    {
+      "time": "1322",
+      "pulse_rate": "126",
+      "pulse_site": "radial",
+      "bp_systolic": "94",
+      "bp_diastolic": "56",
+      "resp_rate": "28",
+      "spo2": "93",
+      "avpu": "V",
+      "pain": "8",
+      "quote": "Signs at one three two two, pulse one two six radial, BP niner four over five six, resps two eight, sats niner three, responds to voice, pain eight."
+    }
+  ],
+  "treatments": [
+    "dressing_hemostatic"
+  ],
+  "dressing_other_type": "",
+  "hypothermia_prevention_type": "",
+  "medications": [
+    {
+      "category": "other",
+      "name": "TXA",
+      "dose": "1 g",
+      "route": "",
+      "time": "1330",
+      "quote": "one gram of TXA four at one three three zero"
+    }
+  ],
+  "other_notes": [],
+  "first_responder_surname": "",
+  "first_responder_first_name": "",
+  "first_responder_last4": ""
+}

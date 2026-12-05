@@ -1,0 +1,78 @@
+{
+  "disagreements": [
+    "Casualty first name: elevenlabs and assemblyai say \"Nisha\", openai says \"Misha\"; took \"Nisha\" as two of three agree.",
+    "TXA route: elevenlabs \"I4\" and assemblyai \"TXAI-4\" are garbles of \"IV\"; openai says IV, so took IV."
+  ],
+  "casualty_surname": "Patel",
+  "casualty_first_name": "Nisha",
+  "last4": "2468",
+  "battle_roster": "",
+  "gender": "F",
+  "service": "Army",
+  "unit": "1 Royal Anglian",
+  "allergies": "",
+  "date": "",
+  "time_of_injury": "1045",
+  "evac": "urgent",
+  "mechanisms": [
+    "gsw"
+  ],
+  "mechanism_other_text": "",
+  "injuries": [
+    {
+      "location": "left side of the neck",
+      "description": "GSW, no exit wound",
+      "body_part": "neck",
+      "side": "left",
+      "quote": "GSW to the left side of the neck"
+    }
+  ],
+  "tourniquets": [],
+  "vitals": [
+    {
+      "time": "1052",
+      "pulse_rate": "116",
+      "pulse_site": "radial",
+      "bp_systolic": "104",
+      "bp_diastolic": "68",
+      "resp_rate": "24",
+      "spo2": "95",
+      "avpu": "A",
+      "pain": "6",
+      "quote": "Signs at 10:52, radial pulse 116, BP 104 over 68, resps 24, sats 95, alert, pain 6 out of 10."
+    },
+    {
+      "time": "1105",
+      "pulse_rate": "104",
+      "pulse_site": "radial",
+      "bp_systolic": "112",
+      "bp_diastolic": "72",
+      "resp_rate": "20",
+      "spo2": "97",
+      "avpu": "A",
+      "pain": "",
+      "quote": "repeat obs at 11:05, radial pulse 104, BP 112 over 72, resps 20, sats 97, alert"
+    }
+  ],
+  "treatments": [
+    "dressing_hemostatic",
+    "dressing_pressure",
+    "breathing_o2"
+  ],
+  "dressing_other_type": "",
+  "hypothermia_prevention_type": "",
+  "medications": [
+    {
+      "category": "other",
+      "name": "TXA",
+      "dose": "2 g",
+      "route": "IV",
+      "time": "1058",
+      "quote": "2 grams of TXA IV at 10:58"
+    }
+  ],
+  "other_notes": [],
+  "first_responder_surname": "Doyle",
+  "first_responder_first_name": "Mia",
+  "first_responder_last4": "3915"
+}

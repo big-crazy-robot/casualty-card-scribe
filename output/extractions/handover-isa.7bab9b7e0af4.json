@@ -1,0 +1,93 @@
+{
+  "disagreements": [
+    "Time of wounding: speaker said six fifteen then corrected to six fifty (\"Wait, correction, six fifty\"; other transcripts render it \"weight correction\"); took 0650.",
+    "TXA route: ElevenLabs heard \"TXA-V\", AssemblyAI \"TXA feed\", OpenAI \"TXA\"; read as TXA IV, though the route is not clearly said.",
+    "Unit: all transcripts give \"One Rifles\" / \"1 rifles\"; written as 1 Rifles."
+  ],
+  "casualty_surname": "",
+  "casualty_first_name": "",
+  "last4": "",
+  "battle_roster": "PK6009",
+  "gender": "M",
+  "service": "Army",
+  "unit": "1 Rifles",
+  "allergies": "",
+  "date": "",
+  "time_of_injury": "0650",
+  "evac": "urgent",
+  "mechanisms": [
+    "artillery"
+  ],
+  "mechanism_other_text": "",
+  "injuries": [
+    {
+      "location": "left buttock",
+      "description": "fragmentation wound",
+      "body_part": "buttock",
+      "side": "left",
+      "quote": "fragmentation wounds to the left buttock and left thigh"
+    },
+    {
+      "location": "left thigh",
+      "description": "fragmentation wound",
+      "body_part": "thigh",
+      "side": "left",
+      "quote": "fragmentation wounds to the left buttock and left thigh"
+    }
+  ],
+  "tourniquets": [
+    {
+      "site": "left_leg",
+      "type": "CAT",
+      "time": "0655",
+      "quote": "CAT on the left thigh at six fifty-five"
+    }
+  ],
+  "vitals": [
+    {
+      "time": "0700",
+      "pulse_rate": "120",
+      "pulse_site": "radial",
+      "bp_systolic": "104",
+      "bp_diastolic": "66",
+      "resp_rate": "24",
+      "spo2": "95",
+      "avpu": "A",
+      "pain": "8",
+      "quote": "Obs at oh seven hours, radial pulse one hundred and twenty, BP one oh four over sixty-six, resps twenty-four, sats ninety-five, alert, pain eight."
+    },
+    {
+      "time": "0715",
+      "pulse_rate": "108",
+      "pulse_site": "radial",
+      "bp_systolic": "112",
+      "bp_diastolic": "70",
+      "resp_rate": "20",
+      "spo2": "97",
+      "avpu": "A",
+      "pain": "6",
+      "quote": "Obs at oh seven fifteen, radial pulse one oh eight, BP one twelve over seventy, resps twenty, sats ninety-seven. Alert, pain six."
+    }
+  ],
+  "treatments": [
+    "dressing_hemostatic"
+  ],
+  "dressing_other_type": "",
+  "hypothermia_prevention_type": "",
+  "medications": [
+    {
+      "category": "other",
+      "name": "TXA",
+      "dose": "2 g",
+      "route": "IV",
+      "time": "0705",
+      "quote": "two grams of TXA-V at oh seven oh five"
+    }
+  ],
+  "other_notes": [
+    "incoming rounds"
+  ],
+  "first_responder_surname": "",
+  "first_responder_first_name": "",
+  "first_responder_last4": ""
+}

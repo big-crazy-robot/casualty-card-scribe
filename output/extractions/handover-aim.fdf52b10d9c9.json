@@ -1,0 +1,56 @@
+{
+  "disagreements": [
+    "Casualty first name: Jas (ElevenLabs) vs Jazz (the other two); took 'Jas' as the first transcript gives surname and first name clearly, spelling uncertain. AssemblyAI 'K.' is read as a mishearing of 'Carr'.",
+    "Time of injury: ElevenLabs 'twenty forty-three November' vs 2040, 3 November in the other two; read as 2040 on 3 November, the time and date having run together.",
+    "Tourniquet was said then retracted as belonging to the other casualty, so no tourniquet recorded."
+  ],
+  "casualty_surname": "Carr",
+  "casualty_first_name": "Jas",
+  "last4": "8336",
+  "battle_roster": "",
+  "gender": "F",
+  "service": "RAF",
+  "unit": "Tactical Medical Wing",
+  "allergies": "",
+  "date": "03-NOV-26",
+  "time_of_injury": "2040",
+  "evac": "routine",
+  "mechanisms": [
+    "grenade"
+  ],
+  "mechanism_other_text": "",
+  "injuries": [
+    {
+      "location": "left forearm",
+      "description": "fragment wound",
+      "body_part": "forearm",
+      "side": "left",
+      "quote": "Fragment wound to the left forearm."
+    }
+  ],
+  "tourniquets": [],
+  "vitals": [
+    {
+      "time": "2050",
+      "pulse_rate": "98",
+      "pulse_site": "radial",
+      "bp_systolic": "122",
+      "bp_diastolic": "80",
+      "resp_rate": "18",
+      "spo2": "98",
+      "avpu": "A",
+      "pain": "5",
+      "quote": "Pulse ninety-eight radial. BP one twenty-two over eighty. Resps eighteen. Sats ninety-eight. Alert. Pain five."
+    }
+  ],
+  "treatments": [
+    "dressing_pressure"
+  ],
+  "dressing_other_type": "",
+  "hypothermia_prevention_type": "",
+  "medications": [],
+  "other_notes": [],
+  "first_responder_surname": "",
+  "first_responder_first_name": "",
+  "first_responder_last4": ""
+}

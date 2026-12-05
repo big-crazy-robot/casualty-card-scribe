@@ -1,0 +1,73 @@
+{
+  "disagreements": [
+    "BP: first said 90/60, speaker corrected to 90 over 50; took 90/50.",
+    "Casualty last four: ElevenLabs 44480, OpenAI 44580, AssemblyAI 44480; took 44480 (two agree). It is five digits as said.",
+    "Responder last four: AssemblyAI 55593, other two 5593; took 5593 (two agree, four digits).",
+    "Casualty surname: OpenAI 'low', others 'Lowe'; took Lowe."
+  ],
+  "casualty_surname": "Lowe",
+  "casualty_first_name": "Megan",
+  "last4": "44480",
+  "battle_roster": "",
+  "gender": "F",
+  "service": "Army",
+  "unit": "21 Engineer Regiment",
+  "allergies": "",
+  "date": "",
+  "time_of_injury": "1110",
+  "evac": "priority",
+  "mechanisms": [
+    "ied"
+  ],
+  "mechanism_other_text": "",
+  "injuries": [
+    {
+      "location": "right upper arm",
+      "description": "fragment wound",
+      "body_part": "upper arm",
+      "side": "right",
+      "quote": "fragment wound to the right upper arm and the right side of the face"
+    },
+    {
+      "location": "right side of face",
+      "description": "fragment wound",
+      "body_part": "cheek",
+      "side": "right",
+      "quote": "fragment wound to the right upper arm and the right side of the face"
+    }
+  ],
+  "tourniquets": [
+    {
+      "site": "right_arm",
+      "type": "CAT",
+      "time": "1114",
+      "quote": "CAT on the right arm at 1114"
+    }
+  ],
+  "vitals": [
+    {
+      "time": "1120",
+      "pulse_rate": "120",
+      "pulse_site": "radial",
+      "bp_systolic": "90",
+      "bp_diastolic": "50",
+      "resp_rate": "24",
+      "spo2": "96",
+      "avpu": "A",
+      "pain": "7",
+      "quote": "Obs at 1120, BP 90/60, fragment wound to the right upper arm and the right side of the face, pulse 120 radial, CAT on the right arm at 1114, last four 44480, resp's 24, sats 96, alert. Pain 7."
+    }
+  ],
+  "treatments": [
+    "dressing_pressure"
+  ],
+  "dressing_other_type": "",
+  "hypothermia_prevention_type": "",
+  "medications": [],
+  "other_notes": [
+    "mounted, top cover"
+  ],
+  "first_responder_surname": "Moss",
+  "first_responder_first_name": "Harry",
+  "first_responder_last4": "5593"
+}

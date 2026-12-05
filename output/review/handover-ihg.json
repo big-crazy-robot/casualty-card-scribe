@@ -1,0 +1,18 @@
+{
+  "warnings": [],
+  "disagreements": [
+    "Unit: all transcripts say 'one unit' with no recognisable unit name; left blank.",
+    "Systolic BP: 90 (elevenlabs) vs 92 (openai, assemblyai); took 92 as two of three agree.",
+    "Sats: 94 (elevenlabs, openai) vs 95 (assemblyai); took 94 as two of three agree.",
+    "Left leg TQ time: 1420 (elevenlabs, assemblyai) vs 1422 (openai); took 1420.",
+    "Right thigh TQ time: 1428 (elevenlabs), 1424 (openai), 1425 (assemblyai); no agreement, left blank.",
+    "Haemostatic dressing: 'Quicksand' (elevenlabs) is a garble of QuikClot; 'hemostatic gauze' in openai; treated as haemostatic dressing. No time taken since only elevenlabs gives 1430 for it.",
+    "Fentanyl dose: 800 micrograms (elevenlabs, openai) vs '8 mg' (assemblyai); took 800 mcg as lozenge dose is 800 mcg.",
+    "Last four of first responder: 33319 (elevenlabs), 334 (openai, incomplete), 3331 (assemblyai); took 3319? Elevenlabs says 'three three one nine' which is 3319; assemblyai '3331' and openai '3 3 4' are partial/garbled, so took 3319.",
+    "Hypothermia prevention: 'hypertonic wound dressing' (elevenlabs), 'thermal blanket' (openai), 'hypothermic protection kit' (assemblyai); taken as hypothermia prevention with thermal blanket as the clearest reading.",
+    "Response level: 'Response to voice' in all; AVPU V.",
+    "Casualty name not given; 'fragment event 22' and 'McCain' are garbles and ignored."
+  ],
+  "dropped": [],
+  "problems": []
+}

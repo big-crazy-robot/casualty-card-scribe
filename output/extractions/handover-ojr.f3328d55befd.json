@@ -1,0 +1,60 @@
+{
+  "disagreements": [],
+  "casualty_surname": "",
+  "casualty_first_name": "",
+  "last4": "",
+  "battle_roster": "TB2251",
+  "gender": "M",
+  "service": "",
+  "unit": "",
+  "allergies": "",
+  "date": "02-NOV-26",
+  "time_of_injury": "1400",
+  "evac": "priority",
+  "mechanisms": [
+    "gsw"
+  ],
+  "mechanism_other_text": "",
+  "injuries": [
+    {
+      "location": "left calf",
+      "description": "GSW",
+      "body_part": "calf",
+      "side": "left",
+      "quote": "Gunshot wound left calf at fourteen hundred"
+    }
+  ],
+  "tourniquets": [
+    {
+      "site": "left_leg",
+      "type": "SOFTT-W",
+      "time": "1405",
+      "quote": "Tourniquet on at fourteen oh five. It's a SOFTT-W left leg."
+    }
+  ],
+  "vitals": [
+    {
+      "time": "1410",
+      "pulse_rate": "110",
+      "pulse_site": "radial",
+      "bp_systolic": "120",
+      "bp_diastolic": "75",
+      "resp_rate": "20",
+      "spo2": "97",
+      "avpu": "A",
+      "pain": "5",
+      "quote": "Obs at fourteen ten. BP one twenty over seventy-five. Resps twenty. He's alert. Sats ninety-seven. Pain five."
+    }
+  ],
+  "treatments": [],
+  "dressing_other_type": "",
+  "hypothermia_prevention_type": "",
+  "medications": [],
+  "other_notes": [
+    "grid 947312",
+    "call sign 32 Bravo"
+  ],
+  "first_responder_surname": "",
+  "first_responder_first_name": "",
+  "first_responder_last4": ""
+}

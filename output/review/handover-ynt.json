@@ -1,0 +1,11 @@
+{
+  "warnings": [],
+  "disagreements": [
+    "Battle roster: speaker said 'two two four one' then corrected to 'two two one four'; the corrected value SP2214 was taken (OpenAI's 'two two two one four' is a mishearing).",
+    "Unit: 'forty-three commander' (ElevenLabs) vs 'forty-three commando' (others); taken as 43 Commando.",
+    "Evac: first said priority, then corrected ('no, upgrade that') to urgent; urgent taken.",
+    "First responder name: 'day pin' / 'Dave, fin' / 'Day, VIN' differ; 'Day' agrees in two transcripts, and 'pin/fin/VIN' is unclear, so surname Day was taken and first name left blank."
+  ],
+  "dropped": [],
+  "problems": []
+}

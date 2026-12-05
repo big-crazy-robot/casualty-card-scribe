@@ -1,0 +1,1835 @@
+{
+  "all": {
+    "recordings": 50,
+    "cards_produced": 50,
+    "fields": {
+      "recall": 0.9387947269303202,
+      "precision": 0.9540669856459331,
+      "all_fields_accuracy": 0.9881751824817518,
+      "stated": 1062,
+      "correct": 997,
+      "wrong": 32,
+      "missed": 33,
+      "invented": 16
+    },
+    "groups": {
+      "identity": {
+        "recall": 0.9182879377431906,
+        "precision": 0.963265306122449,
+        "all_fields_accuracy": 0.954,
+        "stated": 257,
+        "correct": 236,
+        "wrong": 7,
+        "missed": 14,
+        "invented": 2
+      },
+      "evac": {
+        "recall": 0.9782608695652174,
+        "precision": 1.0,
+        "all_fields_accuracy": 0.9933333333333333,
+        "stated": 46,
+        "correct": 45,
+        "wrong": 0,
+        "missed": 1,
+        "invented": 0
+      },
+      "mechanism": {
+        "recall": 0.9215686274509803,
+        "precision": 0.9215686274509803,
+        "all_fields_accuracy": 0.9866666666666667,
+        "stated": 51,
+        "correct": 47,
+        "wrong": 0,
+        "missed": 4,
+        "invented": 4
+      },
+      "tourniquets": {
+        "recall": 0.9322033898305084,
+        "precision": 0.9322033898305084,
+        "all_fields_accuracy": 0.9916666666666667,
+        "stated": 59,
+        "correct": 55,
+        "wrong": 3,
+        "missed": 1,
+        "invented": 1
+      },
+      "vital signs": {
+        "recall": 0.96,
+        "precision": 0.975609756097561,
+        "all_fields_accuracy": 0.99,
+        "stated": 375,
+        "correct": 360,
+        "wrong": 8,
+        "missed": 7,
+        "invented": 1
+      },
+      "treatments": {
+        "recall": 0.9111111111111111,
+        "precision": 0.9111111111111111,
+        "all_fields_accuracy": 0.9906666666666667,
+        "stated": 45,
+        "correct": 41,
+        "wrong": 1,
+        "missed": 3,
+        "invented": 3
+      },
+      "medication": {
+        "recall": 0.9741935483870968,
+        "precision": 0.9617834394904459,
+        "all_fields_accuracy": 0.9963636363636363,
+        "stated": 155,
+        "correct": 151,
+        "wrong": 2,
+        "missed": 2,
+        "invented": 4
+      },
+      "other care": {
+        "recall": 0.9166666666666666,
+        "precision": 0.9166666666666666,
+        "all_fields_accuracy": 0.9914285714285714,
+        "stated": 24,
+        "correct": 22,
+        "wrong": 1,
+        "missed": 1,
+        "invented": 1
+      },
+      "first responder": {
+        "recall": 0.8,
+        "precision": 0.8,
+        "all_fields_accuracy": 0.9,
+        "stated": 50,
+        "correct": 40,
+        "wrong": 10,
+        "missed": 0,
+        "invented": 0
+      }
+    },
+    "worst_fields": [
+      {
+        "field": "time",
+        "recall": 0.8444444444444444,
+        "precision": 0.95,
+        "all_fields_accuracy": 0.86,
+        "stated": 45,
+        "correct": 38,
+        "wrong": 2,
+        "missed": 5,
+        "invented": 0
+      },
+      {
+        "field": "first_responder_name",
+        "recall": 0.72,
+        "precision": 0.72,
+        "all_fields_accuracy": 0.86,
+        "stated": 25,
+        "correct": 18,
+        "wrong": 7,
+        "missed": 0,
+        "invented": 0
+      },
+      {
+        "field": "name",
+        "recall": 0.875,
+        "precision": 0.9032258064516129,
+        "all_fields_accuracy": 0.92,
+        "stated": 32,
+        "correct": 28,
+        "wrong": 3,
+        "missed": 1,
+        "invented": 0
+      },
+      {
+        "field": "unit",
+        "recall": 0.8918918918918919,
+        "precision": 0.9428571428571428,
+        "all_fields_accuracy": 0.92,
+        "stated": 37,
+        "correct": 33,
+        "wrong": 2,
+        "missed": 2,
+        "invented": 0
+      },
+      {
+        "field": "last4",
+        "recall": 0.9,
+        "precision": 1.0,
+        "all_fields_accuracy": 0.94,
+        "stated": 30,
+        "correct": 27,
+        "wrong": 0,
+        "missed": 3,
+        "invented": 0
+      },
+      {
+        "field": "service",
+        "recall": 0.967741935483871,
+        "precision": 0.9375,
+        "all_fields_accuracy": 0.94,
+        "stated": 31,
+        "correct": 30,
+        "wrong": 0,
+        "missed": 1,
+        "invented": 2
+      },
+      {
+        "field": "signs_1_time",
+        "recall": 0.9473684210526315,
+        "precision": 0.9473684210526315,
+        "all_fields_accuracy": 0.94,
+        "stated": 38,
+        "correct": 36,
+        "wrong": 1,
+        "missed": 1,
+        "invented": 1
+      },
+      {
+        "field": "first_responder_last4",
+        "recall": 0.88,
+        "precision": 0.88,
+        "all_fields_accuracy": 0.94,
+        "stated": 25,
+        "correct": 22,
+        "wrong": 3,
+        "missed": 0,
+        "invented": 0
+      },
+      {
+        "field": "mechanism_artillery",
+        "recall": 0.6666666666666666,
+        "precision": 0.6666666666666666,
+        "all_fields_accuracy": 0.96,
+        "stated": 3,
+        "correct": 2,
+        "wrong": 0,
+        "missed": 1,
+        "invented": 1
+      },
+      {
+        "field": "mechanism_burn",
+        "recall": 1.0,
+        "precision": 0.5,
+        "all_fields_accuracy": 0.96,
+        "stated": 2,
+        "correct": 2,
+        "wrong": 0,
+        "missed": 0,
+        "invented": 2
+      }
+    ],
+    "notes": {
+      "mean_similarity": 0.7622622819308758,
+      "exact": 8,
+      "cards_with_notes": 49
+    },
+    "body_map": {
+      "recall": 0.8470588235294118,
+      "precision": 0.9536423841059603,
+      "exact_cards": 42,
+      "correct": 144,
+      "missed": 26,
+      "invented": 7
+    },
+    "errors": [
+      {
+        "file": "handover-aim.wav",
+        "field": "name",
+        "kind": "wrong",
+        "truth": "Kaur, Jas",
+        "got": "Carr, Jas"
+      },
+      {
+        "file": "handover-aim.wav",
+        "field": "mechanism_gsw",
+        "kind": "missed",
+        "truth": true,
+        "got": false
+      },
+      {
+        "file": "handover-ato.wav",
+        "field": "breathing_chest_seal",
+        "kind": "missed",
+        "truth": true,
+        "got": false
+      },
+      {
+        "file": "handover-bwt.wav",
+        "field": "service",
+        "kind": "invented",
+        "truth": "",
+        "got": "Army"
+      },
+      {
+        "file": "handover-cjp.wav",
+        "field": "time",
+        "kind": "missed",
+        "truth": "1200",
+        "got": ""
+      },
+      {
+        "file": "handover-ihg.wav",
+        "field": "unit",
+        "kind": "missed",
+        "truth": "1 Yorks",
+        "got": ""
+      },
+      {
+        "file": "handover-ihg.wav",
+        "field": "tq_right_leg_time",
+        "kind": "missed",
+        "truth": "1424",
+        "got": ""
+      },
+      {
+        "file": "handover-ihg.wav",
+        "field": "tq_left_leg_time",
+        "kind": "wrong",
+        "truth": "1422",
+        "got": "1420"
+      },
+      {
+        "file": "handover-ihg.wav",
+        "field": "combat_pill_pack",
+        "kind": "invented",
+        "truth": false,
+        "got": true
+      },
+      {
+        "file": "handover-ihg.wav",
+        "field": "hypothermia_prevention_type",
+        "kind": "wrong",
+        "truth": "hypothermia prevention kit",
+        "got": "thermal blanket"
+      },
+      {
+        "file": "handover-ihg.wav",
+        "field": "first_responder_name",
+        "kind": "wrong",
+        "truth": "Jones, Sam",
+        "got": "Jones"
+      },
+      {
+        "file": "handover-ihg.wav",
+        "field": "first_responder_last4",
+        "kind": "wrong",
+        "truth": "3318",
+        "got": "3319"
+      },
+      {
+        "file": "handover-inj.wav",
+        "field": "first_responder_name",
+        "kind": "wrong",
+        "truth": "Quinn, Jo",
+        "got": "Quinn, Joe"
+      },
+      {
+        "file": "handover-jql.wav",
+        "field": "dressing_type",
+        "kind": "wrong",
+        "truth": "burns dressings",
+        "got": "burns dressing"
+      },
+      {
+        "file": "handover-jql.wav",
+        "field": "first_responder_last4",
+        "kind": "wrong",
+        "truth": "2285",
+        "got": "2225"
+      },
+      {
+        "file": "handover-jso.wav",
+        "field": "splint",
+        "kind": "missed",
+        "truth": true,
+        "got": false
+      },
+      {
+        "file": "handover-jvq.wav",
+        "field": "other_med_1_route",
+        "kind": "missed",
+        "truth": "IV",
+        "got": ""
+      },
+      {
+        "file": "handover-kdb.wav",
+        "field": "evac_priority",
+        "kind": "missed",
+        "truth": true,
+        "got": false
+      },
+      {
+        "file": "handover-kdb.wav",
+        "field": "name",
+        "kind": "missed",
+        "truth": "Reid, Fiona",
+        "got": ""
+      },
+      {
+        "file": "handover-kdb.wav",
+        "field": "last4",
+        "kind": "missed",
+        "truth": "6363",
+        "got": ""
+      },
+      {
+        "file": "handover-kdb.wav",
+        "field": "gender_f",
+        "kind": "missed",
+        "truth": true,
+        "got": false
+      },
+      {
+        "file": "handover-kdb.wav",
+        "field": "service",
+        "kind": "missed",
+        "truth": "Army",
+        "got": ""
+      },
+      {
+        "file": "handover-kdb.wav",
+        "field": "unit",
+        "kind": "missed",
+        "truth": "29 Commando Royal Artillery",
+        "got": ""
+      },
+      {
+        "file": "handover-kdb.wav",
+        "field": "mechanism_artillery",
+        "kind": "missed",
+        "truth": true,
+        "got": false
+      },
+      {
+        "file": "handover-kdb.wav",
+        "field": "signs_1_time",
+        "kind": "missed",
+        "truth": "0420",
+        "got": ""
+      },
+      {
+        "file": "handover-kdb.wav",
+        "field": "signs_1_pulse",
+        "kind": "missed",
+        "truth": "108 radial",
+        "got": ""
+      },
+      {
+        "file": "handover-kdb.wav",
+        "field": "signs_1_bp_systolic",
+        "kind": "missed",
+        "truth": "112",
+        "got": ""
+      },
+      {
+        "file": "handover-kdb.wav",
+        "field": "signs_1_bp_diastolic",
+        "kind": "missed",
+        "truth": "70",
+        "got": ""
+      },
+      {
+        "file": "handover-kdb.wav",
+        "field": "signs_1_avpu",
+        "kind": "missed",
+        "truth": "A - Alert",
+        "got": ""
+      },
+      {
+        "file": "handover-kdb.wav",
+        "field": "signs_1_pain",
+        "kind": "missed",
+        "truth": "6 Intense",
+        "got": ""
+      },
+      {
+        "file": "handover-kdb.wav",
+        "field": "dressing_hemostatic",
+        "kind": "missed",
+        "truth": true,
+        "got": false
+      },
+      {
+        "file": "handover-kdb.wav",
+        "field": "dressing_pressure",
+        "kind": "missed",
+        "truth": true,
+        "got": false
+      },
+      {
+        "file": "handover-liq.wav",
+        "field": "time",
+        "kind": "wrong",
+        "truth": "1100",
+        "got": "1110"
+      },
+      {
+        "file": "handover-liq.wav",
+        "field": "tq_right_leg_time",
+        "kind": "wrong",
+        "truth": "1106",
+        "got": "1102"
+      },
+      {
+        "file": "handover-liq.wav",
+        "field": "first_responder_name",
+        "kind": "wrong",
+        "truth": "Reece, Owen",
+        "got": "Reese, Owen"
+      },
+      {
+        "file": "handover-lnf.wav",
+        "field": "last4",
+        "kind": "missed",
+        "truth": "4480",
+        "got": ""
+      },
+      {
+        "file": "handover-lrh.wav",
+        "field": "dressing_other",
+        "kind": "invented",
+        "truth": false,
+        "got": true
+      },
+      {
+        "file": "handover-lrh.wav",
+        "field": "dressing_type",
+        "kind": "invented",
+        "truth": "",
+        "got": "left leg dressing"
+      },
+      {
+        "file": "handover-mbs.wav",
+        "field": "mechanism_blunt",
+        "kind": "missed",
+        "truth": true,
+        "got": false
+      },
+      {
+        "file": "handover-mbs.wav",
+        "field": "mechanism_mvc",
+        "kind": "invented",
+        "truth": false,
+        "got": true
+      },
+      {
+        "file": "handover-mbs.wav",
+        "field": "signs_2_time",
+        "kind": "wrong",
+        "truth": "0415",
+        "got": "0450"
+      },
+      {
+        "file": "handover-mbs.wav",
+        "field": "signs_2_pulse",
+        "kind": "wrong",
+        "truth": "116 radial",
+        "got": "160 radial"
+      },
+      {
+        "file": "handover-mbs.wav",
+        "field": "blood_1_route",
+        "kind": "missed",
+        "truth": "IV",
+        "got": ""
+      },
+      {
+        "file": "handover-nwd.wav",
+        "field": "time",
+        "kind": "missed",
+        "truth": "1500",
+        "got": ""
+      },
+      {
+        "file": "handover-oeu.wav",
+        "field": "time",
+        "kind": "missed",
+        "truth": "1910",
+        "got": ""
+      },
+      {
+        "file": "handover-oeu.wav",
+        "field": "mechanism_burn",
+        "kind": "invented",
+        "truth": false,
+        "got": true
+      },
+      {
+        "file": "handover-oeu.wav",
+        "field": "signs_1_avpu",
+        "kind": "wrong",
+        "truth": "V - Verbal",
+        "got": "A - Alert"
+      },
+      {
+        "file": "handover-onh.wav",
+        "field": "unit",
+        "kind": "wrong",
+        "truth": "REME detachment",
+        "got": "REME"
+      },
+      {
+        "file": "handover-oog.wav",
+        "field": "name",
+        "kind": "wrong",
+        "truth": "Davies, Rhys",
+        "got": "Davis, Reese"
+      },
+      {
+        "file": "handover-oog.wav",
+        "field": "date",
+        "kind": "missed",
+        "truth": "04-NOV-26",
+        "got": ""
+      },
+      {
+        "file": "handover-oog.wav",
+        "field": "signs_2_time",
+        "kind": "wrong",
+        "truth": "0920",
+        "got": "0930"
+      },
+      {
+        "file": "handover-pma.wav",
+        "field": "time",
+        "kind": "wrong",
+        "truth": "1306",
+        "got": "1305"
+      },
+      {
+        "file": "handover-qof.wav",
+        "field": "mechanism_artillery",
+        "kind": "invented",
+        "truth": false,
+        "got": true
+      },
+      {
+        "file": "handover-qof.wav",
+        "field": "first_responder_name",
+        "kind": "wrong",
+        "truth": "Hogan, Ciara",
+        "got": "Hogan"
+      },
+      {
+        "file": "handover-riq.wav",
+        "field": "time",
+        "kind": "missed",
+        "truth": "2100",
+        "got": ""
+      },
+      {
+        "file": "handover-riq.wav",
+        "field": "signs_1_spo2",
+        "kind": "wrong",
+        "truth": "95",
+        "got": "94"
+      },
+      {
+        "file": "handover-riq.wav",
+        "field": "first_responder_name",
+        "kind": "wrong",
+        "truth": "Reid, Cal",
+        "got": "Lead, Cal"
+      },
+      {
+        "file": "handover-roo.wav",
+        "field": "dressing_pressure",
+        "kind": "invented",
+        "truth": false,
+        "got": true
+      },
+      {
+        "file": "handover-roo.wav",
+        "field": "other_med_1_name",
+        "kind": "invented",
+        "truth": "",
+        "got": "TXA"
+      },
+      {
+        "file": "handover-roo.wav",
+        "field": "other_med_1_dose",
+        "kind": "invented",
+        "truth": "",
+        "got": "2 g"
+      },
+      {
+        "file": "handover-roo.wav",
+        "field": "other_med_1_route",
+        "kind": "invented",
+        "truth": "",
+        "got": "IV"
+      },
+      {
+        "file": "handover-roo.wav",
+        "field": "other_med_1_time",
+        "kind": "invented",
+        "truth": "",
+        "got": "1058"
+      },
+      {
+        "file": "handover-rtw.wav",
+        "field": "signs_1_time",
+        "kind": "wrong",
+        "truth": "1500",
+        "got": "1505"
+      },
+      {
+        "file": "handover-sfw.wav",
+        "field": "service",
+        "kind": "invented",
+        "truth": "",
+        "got": "Army"
+      },
+      {
+        "file": "handover-uij.wav",
+        "field": "mechanism_mvc",
+        "kind": "missed",
+        "truth": true,
+        "got": false
+      },
+      {
+        "file": "handover-vbf.wav",
+        "field": "signs_1_time",
+        "kind": "invented",
+        "truth": "",
+        "got": "1724"
+      },
+      {
+        "file": "handover-vdi.wav",
+        "field": "time",
+        "kind": "missed",
+        "truth": "0715",
+        "got": ""
+      },
+      {
+        "file": "handover-vdi.wav",
+        "field": "tq_left_leg_time",
+        "kind": "wrong",
+        "truth": "0718",
+        "got": "1715"
+      },
+      {
+        "file": "handover-vdi.wav",
+        "field": "signs_1_pulse",
+        "kind": "missed",
+        "truth": "130",
+        "got": ""
+      },
+      {
+        "file": "handover-xbf.wav",
+        "field": "last4",
+        "kind": "missed",
+        "truth": "3620",
+        "got": ""
+      },
+      {
+        "file": "handover-xqh.wav",
+        "field": "name",
+        "kind": "wrong",
+        "truth": "Murphy, Aoife",
+        "got": "Murphy, Aoi"
+      },
+      {
+        "file": "handover-xqh.wav",
+        "field": "signs_1_bp_diastolic",
+        "kind": "wrong",
+        "truth": "76",
+        "got": "74"
+      },
+      {
+        "file": "handover-xqh.wav",
+        "field": "first_responder_name",
+        "kind": "wrong",
+        "truth": "Ahmed, Zain",
+        "got": "Zayn, Ahmed"
+      },
+      {
+        "file": "handover-xqu.wav",
+        "field": "first_responder_last4",
+        "kind": "wrong",
+        "truth": "9501",
+        "got": "2501"
+      },
+      {
+        "file": "handover-xts.wav",
+        "field": "signs_1_resp_rate",
+        "kind": "wrong",
+        "truth": "16",
+        "got": "18"
+      },
+      {
+        "file": "handover-xts.wav",
+        "field": "analgesic_1_time",
+        "kind": "wrong",
+        "truth": "1600",
+        "got": "1602"
+      },
+      {
+        "file": "handover-xvw.wav",
+        "field": "unit",
+        "kind": "wrong",
+        "truth": "B Company, 1 Rifles",
+        "got": "1 Rifles"
+      },
+      {
+        "file": "handover-ynt.wav",
+        "field": "mechanism_burn",
+        "kind": "invented",
+        "truth": false,
+        "got": true
+      },
+      {
+        "file": "handover-ynt.wav",
+        "field": "first_responder_name",
+        "kind": "wrong",
+        "truth": "Day, Finn",
+        "got": "Day"
+      },
+      {
+        "file": "handover-zas.wav",
+        "field": "tq_type",
+        "kind": "invented",
+        "truth": "",
+        "got": "SAM"
+      },
+      {
+        "file": "handover-zas.wav",
+        "field": "other_med_1_time",
+        "kind": "wrong",
+        "truth": "0755",
+        "got": "0750"
+      }
+    ]
+  },
+  "tuned_on": {
+    "recordings": 15,
+    "cards_produced": 15,
+    "fields": {
+      "recall": 0.9576271186440678,
+      "precision": 0.9713467048710601,
+      "all_fields_accuracy": 0.991727493917275,
+      "stated": 354,
+      "correct": 339,
+      "wrong": 8,
+      "missed": 7,
+      "invented": 2
+    },
+    "groups": {
+      "identity": {
+        "recall": 0.96,
+        "precision": 0.972972972972973,
+        "all_fields_accuracy": 0.9733333333333334,
+        "stated": 75,
+        "correct": 72,
+        "wrong": 1,
+        "missed": 2,
+        "invented": 1
+      },
+      "evac": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "all_fields_accuracy": 1.0,
+        "stated": 14,
+        "correct": 14,
+        "wrong": 0,
+        "missed": 0,
+        "invented": 0
+      },
+      "mechanism": {
+        "recall": 0.9375,
+        "precision": 1.0,
+        "all_fields_accuracy": 0.9944444444444445,
+        "stated": 16,
+        "correct": 15,
+        "wrong": 0,
+        "missed": 1,
+        "invented": 0
+      },
+      "tourniquets": {
+        "recall": 0.9310344827586207,
+        "precision": 0.9642857142857143,
+        "all_fields_accuracy": 0.9888888888888889,
+        "stated": 29,
+        "correct": 27,
+        "wrong": 1,
+        "missed": 1,
+        "invented": 0
+      },
+      "vital signs": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "all_fields_accuracy": 1.0,
+        "stated": 122,
+        "correct": 122,
+        "wrong": 0,
+        "missed": 0,
+        "invented": 0
+      },
+      "treatments": {
+        "recall": 0.8181818181818182,
+        "precision": 0.9,
+        "all_fields_accuracy": 0.9911111111111112,
+        "stated": 11,
+        "correct": 9,
+        "wrong": 1,
+        "missed": 1,
+        "invented": 0
+      },
+      "medication": {
+        "recall": 0.9838709677419355,
+        "precision": 1.0,
+        "all_fields_accuracy": 0.9984848484848485,
+        "stated": 62,
+        "correct": 61,
+        "wrong": 0,
+        "missed": 1,
+        "invented": 0
+      },
+      "other care": {
+        "recall": 0.8181818181818182,
+        "precision": 0.8181818181818182,
+        "all_fields_accuracy": 0.9714285714285714,
+        "stated": 11,
+        "correct": 9,
+        "wrong": 1,
+        "missed": 1,
+        "invented": 1
+      },
+      "first responder": {
+        "recall": 0.7142857142857143,
+        "precision": 0.7142857142857143,
+        "all_fields_accuracy": 0.8666666666666667,
+        "stated": 14,
+        "correct": 10,
+        "wrong": 4,
+        "missed": 0,
+        "invented": 0
+      }
+    },
+    "worst_fields": [
+      {
+        "field": "first_responder_name",
+        "recall": 0.7142857142857143,
+        "precision": 0.7142857142857143,
+        "all_fields_accuracy": 0.8666666666666667,
+        "stated": 7,
+        "correct": 5,
+        "wrong": 2,
+        "missed": 0,
+        "invented": 0
+      },
+      {
+        "field": "first_responder_last4",
+        "recall": 0.7142857142857143,
+        "precision": 0.7142857142857143,
+        "all_fields_accuracy": 0.8666666666666667,
+        "stated": 7,
+        "correct": 5,
+        "wrong": 2,
+        "missed": 0,
+        "invented": 0
+      },
+      {
+        "field": "name",
+        "recall": 0.8333333333333334,
+        "precision": 0.8333333333333334,
+        "all_fields_accuracy": 0.9333333333333333,
+        "stated": 6,
+        "correct": 5,
+        "wrong": 1,
+        "missed": 0,
+        "invented": 0
+      },
+      {
+        "field": "time",
+        "recall": 0.9230769230769231,
+        "precision": 1.0,
+        "all_fields_accuracy": 0.9333333333333333,
+        "stated": 13,
+        "correct": 12,
+        "wrong": 0,
+        "missed": 1,
+        "invented": 0
+      },
+      {
+        "field": "service",
+        "recall": 1.0,
+        "precision": 0.9,
+        "all_fields_accuracy": 0.9333333333333333,
+        "stated": 9,
+        "correct": 9,
+        "wrong": 0,
+        "missed": 0,
+        "invented": 1
+      },
+      {
+        "field": "unit",
+        "recall": 0.9090909090909091,
+        "precision": 1.0,
+        "all_fields_accuracy": 0.9333333333333333,
+        "stated": 11,
+        "correct": 10,
+        "wrong": 0,
+        "missed": 1,
+        "invented": 0
+      },
+      {
+        "field": "mechanism_gsw",
+        "recall": 0.75,
+        "precision": 1.0,
+        "all_fields_accuracy": 0.9333333333333333,
+        "stated": 4,
+        "correct": 3,
+        "wrong": 0,
+        "missed": 1,
+        "invented": 0
+      },
+      {
+        "field": "tq_right_leg_time",
+        "recall": 0.8333333333333334,
+        "precision": 1.0,
+        "all_fields_accuracy": 0.9333333333333333,
+        "stated": 6,
+        "correct": 5,
+        "wrong": 0,
+        "missed": 1,
+        "invented": 0
+      },
+      {
+        "field": "tq_left_leg_time",
+        "recall": 0.6666666666666666,
+        "precision": 0.6666666666666666,
+        "all_fields_accuracy": 0.9333333333333333,
+        "stated": 3,
+        "correct": 2,
+        "wrong": 1,
+        "missed": 0,
+        "invented": 0
+      },
+      {
+        "field": "dressing_type",
+        "recall": 0.0,
+        "precision": 0.0,
+        "all_fields_accuracy": 0.9333333333333333,
+        "stated": 1,
+        "correct": 0,
+        "wrong": 1,
+        "missed": 0,
+        "invented": 0
+      }
+    ],
+    "notes": {
+      "mean_similarity": 0.82253953043157,
+      "exact": 4,
+      "cards_with_notes": 15
+    },
+    "body_map": {
+      "recall": 0.9767441860465116,
+      "precision": 0.9767441860465116,
+      "exact_cards": 14,
+      "correct": 42,
+      "missed": 1,
+      "invented": 1
+    },
+    "errors": [
+      {
+        "file": "handover-aim.wav",
+        "field": "name",
+        "kind": "wrong",
+        "truth": "Kaur, Jas",
+        "got": "Carr, Jas"
+      },
+      {
+        "file": "handover-aim.wav",
+        "field": "mechanism_gsw",
+        "kind": "missed",
+        "truth": true,
+        "got": false
+      },
+      {
+        "file": "handover-ato.wav",
+        "field": "breathing_chest_seal",
+        "kind": "missed",
+        "truth": true,
+        "got": false
+      },
+      {
+        "file": "handover-bwt.wav",
+        "field": "service",
+        "kind": "invented",
+        "truth": "",
+        "got": "Army"
+      },
+      {
+        "file": "handover-cjp.wav",
+        "field": "time",
+        "kind": "missed",
+        "truth": "1200",
+        "got": ""
+      },
+      {
+        "file": "handover-ihg.wav",
+        "field": "unit",
+        "kind": "missed",
+        "truth": "1 Yorks",
+        "got": ""
+      },
+      {
+        "file": "handover-ihg.wav",
+        "field": "tq_right_leg_time",
+        "kind": "missed",
+        "truth": "1424",
+        "got": ""
+      },
+      {
+        "file": "handover-ihg.wav",
+        "field": "tq_left_leg_time",
+        "kind": "wrong",
+        "truth": "1422",
+        "got": "1420"
+      },
+      {
+        "file": "handover-ihg.wav",
+        "field": "combat_pill_pack",
+        "kind": "invented",
+        "truth": false,
+        "got": true
+      },
+      {
+        "file": "handover-ihg.wav",
+        "field": "hypothermia_prevention_type",
+        "kind": "wrong",
+        "truth": "hypothermia prevention kit",
+        "got": "thermal blanket"
+      },
+      {
+        "file": "handover-ihg.wav",
+        "field": "first_responder_name",
+        "kind": "wrong",
+        "truth": "Jones, Sam",
+        "got": "Jones"
+      },
+      {
+        "file": "handover-ihg.wav",
+        "field": "first_responder_last4",
+        "kind": "wrong",
+        "truth": "3318",
+        "got": "3319"
+      },
+      {
+        "file": "handover-inj.wav",
+        "field": "first_responder_name",
+        "kind": "wrong",
+        "truth": "Quinn, Jo",
+        "got": "Quinn, Joe"
+      },
+      {
+        "file": "handover-jql.wav",
+        "field": "dressing_type",
+        "kind": "wrong",
+        "truth": "burns dressings",
+        "got": "burns dressing"
+      },
+      {
+        "file": "handover-jql.wav",
+        "field": "first_responder_last4",
+        "kind": "wrong",
+        "truth": "2285",
+        "got": "2225"
+      },
+      {
+        "file": "handover-jso.wav",
+        "field": "splint",
+        "kind": "missed",
+        "truth": true,
+        "got": false
+      },
+      {
+        "file": "handover-jvq.wav",
+        "field": "other_med_1_route",
+        "kind": "missed",
+        "truth": "IV",
+        "got": ""
+      }
+    ]
+  },
+  "held_out": {
+    "recordings": 35,
+    "cards_produced": 35,
+    "fields": {
+      "recall": 0.9293785310734464,
+      "precision": 0.9454022988505747,
+      "all_fields_accuracy": 0.9866527632950991,
+      "stated": 708,
+      "correct": 658,
+      "wrong": 24,
+      "missed": 26,
+      "invented": 14
+    },
+    "groups": {
+      "identity": {
+        "recall": 0.9010989010989011,
+        "precision": 0.9590643274853801,
+        "all_fields_accuracy": 0.9457142857142857,
+        "stated": 182,
+        "correct": 164,
+        "wrong": 6,
+        "missed": 12,
+        "invented": 1
+      },
+      "evac": {
+        "recall": 0.96875,
+        "precision": 1.0,
+        "all_fields_accuracy": 0.9904761904761905,
+        "stated": 32,
+        "correct": 31,
+        "wrong": 0,
+        "missed": 1,
+        "invented": 0
+      },
+      "mechanism": {
+        "recall": 0.9142857142857143,
+        "precision": 0.8888888888888888,
+        "all_fields_accuracy": 0.9833333333333333,
+        "stated": 35,
+        "correct": 32,
+        "wrong": 0,
+        "missed": 3,
+        "invented": 4
+      },
+      "tourniquets": {
+        "recall": 0.9333333333333333,
+        "precision": 0.9032258064516129,
+        "all_fields_accuracy": 0.9928571428571429,
+        "stated": 30,
+        "correct": 28,
+        "wrong": 2,
+        "missed": 0,
+        "invented": 1
+      },
+      "vital signs": {
+        "recall": 0.9407114624505929,
+        "precision": 0.9635627530364372,
+        "all_fields_accuracy": 0.9857142857142858,
+        "stated": 253,
+        "correct": 238,
+        "wrong": 8,
+        "missed": 7,
+        "invented": 1
+      },
+      "treatments": {
+        "recall": 0.9411764705882353,
+        "precision": 0.9142857142857143,
+        "all_fields_accuracy": 0.9904761904761905,
+        "stated": 34,
+        "correct": 32,
+        "wrong": 0,
+        "missed": 2,
+        "invented": 3
+      },
+      "medication": {
+        "recall": 0.967741935483871,
+        "precision": 0.9375,
+        "all_fields_accuracy": 0.9954545454545455,
+        "stated": 93,
+        "correct": 90,
+        "wrong": 2,
+        "missed": 1,
+        "invented": 4
+      },
+      "other care": {
+        "recall": 1.0,
+        "precision": 1.0,
+        "all_fields_accuracy": 1.0,
+        "stated": 13,
+        "correct": 13,
+        "wrong": 0,
+        "missed": 0,
+        "invented": 0
+      },
+      "first responder": {
+        "recall": 0.8333333333333334,
+        "precision": 0.8333333333333334,
+        "all_fields_accuracy": 0.9142857142857143,
+        "stated": 36,
+        "correct": 30,
+        "wrong": 6,
+        "missed": 0,
+        "invented": 0
+      }
+    },
+    "worst_fields": [
+      {
+        "field": "time",
+        "recall": 0.8125,
+        "precision": 0.9285714285714286,
+        "all_fields_accuracy": 0.8285714285714286,
+        "stated": 32,
+        "correct": 26,
+        "wrong": 2,
+        "missed": 4,
+        "invented": 0
+      },
+      {
+        "field": "first_responder_name",
+        "recall": 0.7222222222222222,
+        "precision": 0.7222222222222222,
+        "all_fields_accuracy": 0.8571428571428571,
+        "stated": 18,
+        "correct": 13,
+        "wrong": 5,
+        "missed": 0,
+        "invented": 0
+      },
+      {
+        "field": "name",
+        "recall": 0.8846153846153846,
+        "precision": 0.92,
+        "all_fields_accuracy": 0.9142857142857143,
+        "stated": 26,
+        "correct": 23,
+        "wrong": 2,
+        "missed": 1,
+        "invented": 0
+      },
+      {
+        "field": "last4",
+        "recall": 0.875,
+        "precision": 1.0,
+        "all_fields_accuracy": 0.9142857142857143,
+        "stated": 24,
+        "correct": 21,
+        "wrong": 0,
+        "missed": 3,
+        "invented": 0
+      },
+      {
+        "field": "unit",
+        "recall": 0.8846153846153846,
+        "precision": 0.92,
+        "all_fields_accuracy": 0.9142857142857143,
+        "stated": 26,
+        "correct": 23,
+        "wrong": 2,
+        "missed": 1,
+        "invented": 0
+      },
+      {
+        "field": "signs_1_time",
+        "recall": 0.9230769230769231,
+        "precision": 0.9230769230769231,
+        "all_fields_accuracy": 0.9142857142857143,
+        "stated": 26,
+        "correct": 24,
+        "wrong": 1,
+        "missed": 1,
+        "invented": 1
+      },
+      {
+        "field": "service",
+        "recall": 0.9545454545454546,
+        "precision": 0.9545454545454546,
+        "all_fields_accuracy": 0.9428571428571428,
+        "stated": 22,
+        "correct": 21,
+        "wrong": 0,
+        "missed": 1,
+        "invented": 1
+      },
+      {
+        "field": "mechanism_artillery",
+        "recall": 0.5,
+        "precision": 0.5,
+        "all_fields_accuracy": 0.9428571428571428,
+        "stated": 2,
+        "correct": 1,
+        "wrong": 0,
+        "missed": 1,
+        "invented": 1
+      },
+      {
+        "field": "mechanism_burn",
+        "recall": 1.0,
+        "precision": 0.3333333333333333,
+        "all_fields_accuracy": 0.9428571428571428,
+        "stated": 1,
+        "correct": 1,
+        "wrong": 0,
+        "missed": 0,
+        "invented": 2
+      },
+      {
+        "field": "mechanism_mvc",
+        "recall": 0.8,
+        "precision": 0.8,
+        "all_fields_accuracy": 0.9428571428571428,
+        "stated": 5,
+        "correct": 4,
+        "wrong": 0,
+        "missed": 1,
+        "invented": 1
+      }
+    ],
+    "notes": {
+      "mean_similarity": 0.7356693781805693,
+      "exact": 4,
+      "cards_with_notes": 34
+    },
+    "body_map": {
+      "recall": 0.8031496062992126,
+      "precision": 0.9444444444444444,
+      "exact_cards": 28,
+      "correct": 102,
+      "missed": 25,
+      "invented": 6
+    },
+    "errors": [
+      {
+        "file": "handover-kdb.wav",
+        "field": "evac_priority",
+        "kind": "missed",
+        "truth": true,
+        "got": false
+      },
+      {
+        "file": "handover-kdb.wav",
+        "field": "name",
+        "kind": "missed",
+        "truth": "Reid, Fiona",
+        "got": ""
+      },
+      {
+        "file": "handover-kdb.wav",
+        "field": "last4",
+        "kind": "missed",
+        "truth": "6363",
+        "got": ""
+      },
+      {
+        "file": "handover-kdb.wav",
+        "field": "gender_f",
+        "kind": "missed",
+        "truth": true,
+        "got": false
+      },
+      {
+        "file": "handover-kdb.wav",
+        "field": "service",
+        "kind": "missed",
+        "truth": "Army",
+        "got": ""
+      },
+      {
+        "file": "handover-kdb.wav",
+        "field": "unit",
+        "kind": "missed",
+        "truth": "29 Commando Royal Artillery",
+        "got": ""
+      },
+      {
+        "file": "handover-kdb.wav",
+        "field": "mechanism_artillery",
+        "kind": "missed",
+        "truth": true,
+        "got": false
+      },
+      {
+        "file": "handover-kdb.wav",
+        "field": "signs_1_time",
+        "kind": "missed",
+        "truth": "0420",
+        "got": ""
+      },
+      {
+        "file": "handover-kdb.wav",
+        "field": "signs_1_pulse",
+        "kind": "missed",
+        "truth": "108 radial",
+        "got": ""
+      },
+      {
+        "file": "handover-kdb.wav",
+        "field": "signs_1_bp_systolic",
+        "kind": "missed",
+        "truth": "112",
+        "got": ""
+      },
+      {
+        "file": "handover-kdb.wav",
+        "field": "signs_1_bp_diastolic",
+        "kind": "missed",
+        "truth": "70",
+        "got": ""
+      },
+      {
+        "file": "handover-kdb.wav",
+        "field": "signs_1_avpu",
+        "kind": "missed",
+        "truth": "A - Alert",
+        "got": ""
+      },
+      {
+        "file": "handover-kdb.wav",
+        "field": "signs_1_pain",
+        "kind": "missed",
+        "truth": "6 Intense",
+        "got": ""
+      },
+      {
+        "file": "handover-kdb.wav",
+        "field": "dressing_hemostatic",
+        "kind": "missed",
+        "truth": true,
+        "got": false
+      },
+      {
+        "file": "handover-kdb.wav",
+        "field": "dressing_pressure",
+        "kind": "missed",
+        "truth": true,
+        "got": false
+      },
+      {
+        "file": "handover-liq.wav",
+        "field": "time",
+        "kind": "wrong",
+        "truth": "1100",
+        "got": "1110"
+      },
+      {
+        "file": "handover-liq.wav",
+        "field": "tq_right_leg_time",
+        "kind": "wrong",
+        "truth": "1106",
+        "got": "1102"
+      },
+      {
+        "file": "handover-liq.wav",
+        "field": "first_responder_name",
+        "kind": "wrong",
+        "truth": "Reece, Owen",
+        "got": "Reese, Owen"
+      },
+      {
+        "file": "handover-lnf.wav",
+        "field": "last4",
+        "kind": "missed",
+        "truth": "4480",
+        "got": ""
+      },
+      {
+        "file": "handover-lrh.wav",
+        "field": "dressing_other",
+        "kind": "invented",
+        "truth": false,
+        "got": true
+      },
+      {
+        "file": "handover-lrh.wav",
+        "field": "dressing_type",
+        "kind": "invented",
+        "truth": "",
+        "got": "left leg dressing"
+      },
+      {
+        "file": "handover-mbs.wav",
+        "field": "mechanism_blunt",
+        "kind": "missed",
+        "truth": true,
+        "got": false
+      },
+      {
+        "file": "handover-mbs.wav",
+        "field": "mechanism_mvc",
+        "kind": "invented",
+        "truth": false,
+        "got": true
+      },
+      {
+        "file": "handover-mbs.wav",
+        "field": "signs_2_time",
+        "kind": "wrong",
+        "truth": "0415",
+        "got": "0450"
+      },
+      {
+        "file": "handover-mbs.wav",
+        "field": "signs_2_pulse",
+        "kind": "wrong",
+        "truth": "116 radial",
+        "got": "160 radial"
+      },
+      {
+        "file": "handover-mbs.wav",
+        "field": "blood_1_route",
+        "kind": "missed",
+        "truth": "IV",
+        "got": ""
+      },
+      {
+        "file": "handover-nwd.wav",
+        "field": "time",
+        "kind": "missed",
+        "truth": "1500",
+        "got": ""
+      },
+      {
+        "file": "handover-oeu.wav",
+        "field": "time",
+        "kind": "missed",
+        "truth": "1910",
+        "got": ""
+      },
+      {
+        "file": "handover-oeu.wav",
+        "field": "mechanism_burn",
+        "kind": "invented",
+        "truth": false,
+        "got": true
+      },
+      {
+        "file": "handover-oeu.wav",
+        "field": "signs_1_avpu",
+        "kind": "wrong",
+        "truth": "V - Verbal",
+        "got": "A - Alert"
+      },
+      {
+        "file": "handover-onh.wav",
+        "field": "unit",
+        "kind": "wrong",
+        "truth": "REME detachment",
+        "got": "REME"
+      },
+      {
+        "file": "handover-oog.wav",
+        "field": "name",
+        "kind": "wrong",
+        "truth": "Davies, Rhys",
+        "got": "Davis, Reese"
+      },
+      {
+        "file": "handover-oog.wav",
+        "field": "date",
+        "kind": "missed",
+        "truth": "04-NOV-26",
+        "got": ""
+      },
+      {
+        "file": "handover-oog.wav",
+        "field": "signs_2_time",
+        "kind": "wrong",
+        "truth": "0920",
+        "got": "0930"
+      },
+      {
+        "file": "handover-pma.wav",
+        "field": "time",
+        "kind": "wrong",
+        "truth": "1306",
+        "got": "1305"
+      },
+      {
+        "file": "handover-qof.wav",
+        "field": "mechanism_artillery",
+        "kind": "invented",
+        "truth": false,
+        "got": true
+      },
+      {
+        "file": "handover-qof.wav",
+        "field": "first_responder_name",
+        "kind": "wrong",
+        "truth": "Hogan, Ciara",
+        "got": "Hogan"
+      },
+      {
+        "file": "handover-riq.wav",
+        "field": "time",
+        "kind": "missed",
+        "truth": "2100",
+        "got": ""
+      },
+      {
+        "file": "handover-riq.wav",
+        "field": "signs_1_spo2",
+        "kind": "wrong",
+        "truth": "95",
+        "got": "94"
+      },
+      {
+        "file": "handover-riq.wav",
+        "field": "first_responder_name",
+        "kind": "wrong",
+        "truth": "Reid, Cal",
+        "got": "Lead, Cal"
+      },
+      {
+        "file": "handover-roo.wav",
+        "field": "dressing_pressure",
+        "kind": "invented",
+        "truth": false,
+        "got": true
+      },
+      {
+        "file": "handover-roo.wav",
+        "field": "other_med_1_name",
+        "kind": "invented",
+        "truth": "",
+        "got": "TXA"
+      },
+      {
+        "file": "handover-roo.wav",
+        "field": "other_med_1_dose",
+        "kind": "invented",
+        "truth": "",
+        "got": "2 g"
+      },
+      {
+        "file": "handover-roo.wav",
+        "field": "other_med_1_route",
+        "kind": "invented",
+        "truth": "",
+        "got": "IV"
+      },
+      {
+        "file": "handover-roo.wav",
+        "field": "other_med_1_time",
+        "kind": "invented",
+        "truth": "",
+        "got": "1058"
+      },
+      {
+        "file": "handover-rtw.wav",
+        "field": "signs_1_time",
+        "kind": "wrong",
+        "truth": "1500",
+        "got": "1505"
+      },
+      {
+        "file": "handover-sfw.wav",
+        "field": "service",
+        "kind": "invented",
+        "truth": "",
+        "got": "Army"
+      },
+      {
+        "file": "handover-uij.wav",
+        "field": "mechanism_mvc",
+        "kind": "missed",
+        "truth": true,
+        "got": false
+      },
+      {
+        "file": "handover-vbf.wav",
+        "field": "signs_1_time",
+        "kind": "invented",
+        "truth": "",
+        "got": "1724"
+      },
+      {
+        "file": "handover-vdi.wav",
+        "field": "time",
+        "kind": "missed",
+        "truth": "0715",
+        "got": ""
+      },
+      {
+        "file": "handover-vdi.wav",
+        "field": "tq_left_leg_time",
+        "kind": "wrong",
+        "truth": "0718",
+        "got": "1715"
+      },
+      {
+        "file": "handover-vdi.wav",
+        "field": "signs_1_pulse",
+        "kind": "missed",
+        "truth": "130",
+        "got": ""
+      },
+      {
+        "file": "handover-xbf.wav",
+        "field": "last4",
+        "kind": "missed",
+        "truth": "3620",
+        "got": ""
+      },
+      {
+        "file": "handover-xqh.wav",
+        "field": "name",
+        "kind": "wrong",
+        "truth": "Murphy, Aoife",
+        "got": "Murphy, Aoi"
+      },
+      {
+        "file": "handover-xqh.wav",
+        "field": "signs_1_bp_diastolic",
+        "kind": "wrong",
+        "truth": "76",
+        "got": "74"
+      },
+      {
+        "file": "handover-xqh.wav",
+        "field": "first_responder_name",
+        "kind": "wrong",
+        "truth": "Ahmed, Zain",
+        "got": "Zayn, Ahmed"
+      },
+      {
+        "file": "handover-xqu.wav",
+        "field": "first_responder_last4",
+        "kind": "wrong",
+        "truth": "9501",
+        "got": "2501"
+      },
+      {
+        "file": "handover-xts.wav",
+        "field": "signs_1_resp_rate",
+        "kind": "wrong",
+        "truth": "16",
+        "got": "18"
+      },
+      {
+        "file": "handover-xts.wav",
+        "field": "analgesic_1_time",
+        "kind": "wrong",
+        "truth": "1600",
+        "got": "1602"
+      },
+      {
+        "file": "handover-xvw.wav",
+        "field": "unit",
+        "kind": "wrong",
+        "truth": "B Company, 1 Rifles",
+        "got": "1 Rifles"
+      },
+      {
+        "file": "handover-ynt.wav",
+        "field": "mechanism_burn",
+        "kind": "invented",
+        "truth": false,
+        "got": true
+      },
+      {
+        "file": "handover-ynt.wav",
+        "field": "first_responder_name",
+        "kind": "wrong",
+        "truth": "Day, Finn",
+        "got": "Day"
+      },
+      {
+        "file": "handover-zas.wav",
+        "field": "tq_type",
+        "kind": "invented",
+        "truth": "",
+        "got": "SAM"
+      },
+      {
+        "file": "handover-zas.wav",
+        "field": "other_med_1_time",
+        "kind": "wrong",
+        "truth": "0755",
+        "got": "0750"
+      }
+    ]
+  }
+}

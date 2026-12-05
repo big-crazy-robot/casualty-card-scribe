@@ -1,0 +1,71 @@
+{
+  "disagreements": [
+    "Time of injury: elevenlabs and openai say 1615, assemblyai says 1650; took 1615 because 1650 would be after the tourniquet (1620) and fentanyl (1625).",
+    "Tourniquet time: a TQ time of 1602 was read back and corrected with 'Negative, 1620'; took 1620 in all transcripts.",
+    "Unit: 'One Irish Guards' / 'one Irish Guard' / '1 Irish Guards' all sound like the same unit; wrote 1 Irish Guards.",
+    "Fentanyl dose unit: 'mics', 'micrograms', 'mgs' all read as 800 mcg (lozenge dose)."
+  ],
+  "casualty_surname": "Doyle",
+  "casualty_first_name": "Sean",
+  "last4": "7712",
+  "battle_roster": "",
+  "gender": "M",
+  "service": "Army",
+  "unit": "1 Irish Guards",
+  "allergies": "",
+  "date": "",
+  "time_of_injury": "1615",
+  "evac": "priority",
+  "mechanisms": [
+    "gsw"
+  ],
+  "mechanism_other_text": "",
+  "injuries": [
+    {
+      "location": "right forearm",
+      "description": "GSW",
+      "body_part": "forearm",
+      "side": "right",
+      "quote": "Mechanism GSW to the right forearm"
+    }
+  ],
+  "tourniquets": [
+    {
+      "site": "right_arm",
+      "type": "CAT",
+      "time": "1620",
+      "quote": "Tourniquet right arm, CAT at 1620."
+    }
+  ],
+  "vitals": [
+    {
+      "time": "",
+      "pulse_rate": "118",
+      "pulse_site": "radial",
+      "bp_systolic": "116",
+      "bp_diastolic": "74",
+      "resp_rate": "22",
+      "spo2": "97",
+      "avpu": "A",
+      "pain": "7",
+      "quote": "pulse 118 radial, BP 116 over 74, Resps 22, sats 97, alert, pain seven"
+    }
+  ],
+  "treatments": [],
+  "dressing_other_type": "",
+  "hypothermia_prevention_type": "",
+  "medications": [
+    {
+      "category": "analgesic",
+      "name": "fentanyl",
+      "dose": "800 mcg",
+      "route": "OTFC",
+      "time": "1625",
+      "quote": "Fentanyl lozenge, 800 mics, 1625."
+    }
+  ],
+  "other_notes": [],
+  "first_responder_surname": "",
+  "first_responder_first_name": "",
+  "first_responder_last4": ""
+}

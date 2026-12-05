@@ -1,0 +1,13 @@
+{
+  "warnings": [],
+  "disagreements": [
+    "Time of injury: elevenlabs '03240', openai 'zero three two forty', assemblyai '0340'; took 0340 as the only valid time and consistent with signs at 0348.",
+    "Whole blood time: elevenlabs 'via 0405', openai '0 4 0 5', assemblyai '0495' (not a valid time); took 0405. Route said as 'via' or 'V' is unclear, so route left blank.",
+    "Fentanyl time: '03.50' in two transcripts, '3.50' in the third; took 0350.",
+    "Last four of casualty: elevenlabs and openai 'one five zero five'/'one five oh five', assemblyai 1505; all agree on 1505.",
+    "Unit: '4th Regiment Royal Artillery' taken as 4 RA (4th Regiment Royal Artillery).",
+    "Resp rate: openai 'RISP' read as resp."
+  ],
+  "dropped": [],
+  "problems": []
+}

@@ -1,0 +1,81 @@
+{
+  "disagreements": [
+    "Unit: elevenlabs 'two Yorks', openai '2 B OX', assemblyai '2B Yorks'; taken as 2 Yorks since all sound like a Yorks battalion.",
+    "Carotid pulse: elevenlabs and openai say 140, assemblyai says 130; took 140 as two of three transcripts agree."
+  ],
+  "casualty_surname": "Taylor",
+  "casualty_first_name": "",
+  "last4": "5033",
+  "battle_roster": "",
+  "gender": "M",
+  "service": "Army",
+  "unit": "2 Yorks",
+  "allergies": "",
+  "date": "",
+  "time_of_injury": "1220",
+  "evac": "urgent",
+  "mechanisms": [
+    "ied"
+  ],
+  "mechanism_other_text": "",
+  "injuries": [
+    {
+      "location": "right leg above knee",
+      "description": "traumatic amputation",
+      "body_part": "leg above knee",
+      "side": "right",
+      "quote": "He's lost his right leg above the knee."
+    }
+  ],
+  "tourniquets": [
+    {
+      "site": "right_leg",
+      "type": "CAT",
+      "time": "",
+      "quote": "Tourniquet CAT went on, um, about ten minutes ago."
+    },
+    {
+      "site": "right_leg",
+      "type": "",
+      "time": "1235",
+      "quote": "Put that on at twelve thirty-five."
+    }
+  ],
+  "vitals": [
+    {
+      "time": "",
+      "pulse_rate": "140",
+      "pulse_site": "carotid",
+      "bp_systolic": "",
+      "bp_diastolic": "",
+      "resp_rate": "30",
+      "spo2": "",
+      "avpu": "P",
+      "pain": "",
+      "quote": "Pulse, I'm getting a carotid of about a hundred and forty. Can't find a radial. Breathing's fast, about thirty. He's, he's responding to pain."
+    }
+  ],
+  "treatments": [],
+  "dressing_other_type": "",
+  "hypothermia_prevention_type": "",
+  "medications": [
+    {
+      "category": "other",
+      "name": "TXA",
+      "dose": "2 g",
+      "route": "IO",
+      "time": "1238",
+      "quote": "Given him two grams of TXA through the IO at twelve thirty-eight."
+    }
+  ],
+  "other_notes": [
+    "pressure plate IED",
+    "no radial pulse",
+    "first TQ time unknown",
+    "second tourniquet also right leg",
+    "MERT requested"
+  ],
+  "first_responder_surname": "Byrne",
+  "first_responder_first_name": "Tom",
+  "first_responder_last4": "1662"
+}

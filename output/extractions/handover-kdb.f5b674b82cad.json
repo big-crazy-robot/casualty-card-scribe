@@ -1,0 +1,43 @@
+{
+  "disagreements": [
+    "Resp rate: ElevenLabs has \"Three six one twenty-two\", the others have \"Recepts were\" and \"Resips were\" before 22, so I read it as \"resps were 22\" and took 22.",
+    "Time 0405: all three transcripts agree on the time. It is not clear whether it is the time of injury or the time of the observations. I took it as time of injury and left the vitals time blank."
+  ],
+  "casualty_surname": "",
+  "casualty_first_name": "",
+  "last4": "",
+  "battle_roster": "",
+  "gender": "",
+  "service": "",
+  "unit": "",
+  "allergies": "",
+  "date": "",
+  "time_of_injury": "0405",
+  "evac": "",
+  "mechanisms": [],
+  "mechanism_other_text": "",
+  "injuries": [],
+  "tourniquets": [],
+  "vitals": [
+    {
+      "time": "",
+      "pulse_rate": "",
+      "pulse_site": "",
+      "bp_systolic": "",
+      "bp_diastolic": "",
+      "resp_rate": "22",
+      "spo2": "95",
+      "avpu": "",
+      "pain": "",
+      "quote": "Resips were 22, sats 95."
+    }
+  ],
+  "treatments": [],
+  "dressing_other_type": "",
+  "hypothermia_prevention_type": "",
+  "medications": [],
+  "other_notes": [],
+  "first_responder_surname": "",
+  "first_responder_first_name": "",
+  "first_responder_last4": ""
+}

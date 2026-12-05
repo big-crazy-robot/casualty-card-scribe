@@ -1,0 +1,12 @@
+{
+  "warnings": [],
+  "disagreements": [
+    "Time of injury: transcripts give 'twenty-one Solon' / '21 sewing' / '21 sewing', which is not a clear time, so it is left blank.",
+    "Unit: 'three Scott's' / 'three Scots' / 'Threescott' read as 3 Scots.",
+    "First responder name: 'Weed, Cal' vs 'lead cal' / 'Lead Cal'; two of three say Lead, so Lead, Cal taken. Last four 7420 (assemblyai '47420' read as garbled).",
+    "Sats: one transcript says '190', others 90 before the seal; 90 taken, with 94 after seal recorded as the current reading.",
+    "Evac: speaker wavered between priority and urgent and settled on 'I'd say urgent'."
+  ],
+  "dropped": [],
+  "problems": []
+}

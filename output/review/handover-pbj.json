@@ -1,0 +1,10 @@
+{
+  "warnings": [],
+  "disagreements": [
+    "Fentanyl lollipop time: two transcripts say 0855 and one says 0850; took 0855 (majority).",
+    "One transcript renders TXA as \"TXL\"; took TXA (the other two agree and it fits the two 1 g doses).",
+    "\"Moxie\"/\"Moxi\" taken as moxifloxacin, an oral antibiotic given at 400; the dose unit is not said, so 400 mg is assumed. \"Same time\" taken as the fentanyl time, 0855."
+  ],
+  "dropped": [],
+  "problems": []
+}

@@ -1,0 +1,9 @@
+{
+  "warnings": [],
+  "disagreements": [
+    "Resp rate: first transcript 'RSPS', others 'resps'/'Resp's' - all read as respiratory rate 28",
+    "Time of injury and obs times written as words in one transcript and digits in others - same values (2240, 2248)"
+  ],
+  "dropped": [],
+  "problems": []
+}

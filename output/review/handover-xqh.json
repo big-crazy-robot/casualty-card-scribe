@@ -1,0 +1,14 @@
+{
+  "warnings": [],
+  "disagreements": [
+    "Casualty first name: elevenlabs 'Aoi', openai 'A or', assemblyai 'AOE'; took 'Aoi' as the most complete reading, uncertain spelling.",
+    "Unit: transcripts say 'Army One Regiment RMP'; taken as '1 Regiment RMP'.",
+    "Year: openai says 2024, elevenlabs and assemblyai say 2026; took 2026 (two of three agree).",
+    "Diastolic BP: elevenlabs and openai say 74, assemblyai says 76; took 74 (two of three agree).",
+    "Ketamine time: elevenlabs and openai say 2325, assemblyai says 2320; took 2325 (two of three agree).",
+    "First responder surname: Zayn / Zayid / Zain; took 'Zayn' from elevenlabs, uncertain spelling.",
+    "First responder last four: elevenlabs and openai say 1944, assemblyai 'last call 1944' agrees on the digits."
+  ],
+  "dropped": [],
+  "problems": []
+}

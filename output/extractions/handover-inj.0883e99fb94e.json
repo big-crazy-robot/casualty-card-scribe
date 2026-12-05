@@ -1,0 +1,76 @@
+{
+  "disagreements": [
+    "Time of injury: two transcripts say 2050, one says 2015. Obs were taken at 2020 and the handover is in time order, so an injury at 2050 is impossible; 2015 was taken.",
+    "Antibiotic: one transcript says paracetamol 1 g IV, two say ertapenem 1 g IV. Ertapenem fits a GSW to the abdomen and was taken.",
+    "Casualty first name: two transcripts say \"IMR\" and one says \"Imran\". Imran was taken."
+  ],
+  "casualty_surname": "Khan",
+  "casualty_first_name": "Imran",
+  "last4": "0847",
+  "battle_roster": "",
+  "gender": "M",
+  "service": "Army",
+  "unit": "1 Yorks",
+  "allergies": "codeine",
+  "date": "29-OCT-26",
+  "time_of_injury": "2015",
+  "evac": "urgent",
+  "mechanisms": [
+    "gsw"
+  ],
+  "mechanism_other_text": "",
+  "injuries": [
+    {
+      "location": "left lower abdomen",
+      "description": "GSW entry wound",
+      "body_part": "lower abdomen",
+      "side": "left",
+      "quote": "Entry's left lower abdomen"
+    }
+  ],
+  "tourniquets": [],
+  "vitals": [
+    {
+      "time": "2020",
+      "pulse_rate": "124",
+      "pulse_site": "radial",
+      "bp_systolic": "96",
+      "bp_diastolic": "60",
+      "resp_rate": "24",
+      "spo2": "96",
+      "avpu": "A",
+      "pain": "8",
+      "quote": "pulse is about 124, radial, BP's ER 96/60. He's breathing about 24, sats 96."
+    }
+  ],
+  "treatments": [
+    "dressing_pressure"
+  ],
+  "dressing_other_type": "",
+  "hypothermia_prevention_type": "",
+  "medications": [
+    {
+      "category": "antibiotic",
+      "name": "ertapenem",
+      "dose": "1 g",
+      "route": "IV",
+      "time": "2030",
+      "quote": "I've given him ertapenem, 1 gram, IV at 2030"
+    },
+    {
+      "category": "analgesic",
+      "name": "fentanyl",
+      "dose": "800 mcg",
+      "route": "OTFC",
+      "time": "2025",
+      "quote": "a fentanyl lozenge, 800, at 2025"
+    }
+  ],
+  "other_notes": [
+    "no exit wound found",
+    "bowel not out"
+  ],
+  "first_responder_surname": "Quinn",
+  "first_responder_first_name": "Joe",
+  "first_responder_last4": "5713"
+}

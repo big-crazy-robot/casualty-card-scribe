@@ -1,0 +1,79 @@
+{
+  "disagreements": [
+    "Casualty last four: elevenlabs has 'one two one seven two six', the other two have 1176; took 1176 because two transcripts agree and it is the four-digit form.",
+    "Respiratory rate: openai has 'reassess 24 assisted' and assemblyai has 'Respairs 24 assisted'; took 'resps 24 assisted' from elevenlabs.",
+    "Pressure dressings: first said on both legs, then corrected to the left leg only; recorded as pressure dressing on the left leg only."
+  ],
+  "casualty_surname": "Evans",
+  "casualty_first_name": "",
+  "last4": "1176",
+  "battle_roster": "",
+  "gender": "M",
+  "service": "",
+  "unit": "1 Royal Welsh",
+  "allergies": "",
+  "date": "01-NOV-26",
+  "time_of_injury": "0820",
+  "evac": "urgent",
+  "mechanisms": [
+    "ied"
+  ],
+  "mechanism_other_text": "",
+  "injuries": [
+    {
+      "location": "face",
+      "description": "massive facial injury",
+      "body_part": "face",
+      "side": "none",
+      "quote": "Massive facial injuries"
+    },
+    {
+      "location": "both legs",
+      "description": "fragment wound",
+      "body_part": "whole leg",
+      "side": "both",
+      "quote": "fragment wounds to both legs"
+    }
+  ],
+  "tourniquets": [],
+  "vitals": [
+    {
+      "time": "0838",
+      "pulse_rate": "124",
+      "pulse_site": "radial",
+      "bp_systolic": "100",
+      "bp_diastolic": "64",
+      "resp_rate": "24",
+      "spo2": "92",
+      "avpu": "P",
+      "pain": "",
+      "quote": "Obs at 0838, radial pulse 124, sats 92 after the cric"
+    }
+  ],
+  "treatments": [
+    "airway_cric",
+    "breathing_o2",
+    "dressing_pressure"
+  ],
+  "dressing_other_type": "",
+  "hypothermia_prevention_type": "",
+  "medications": [
+    {
+      "category": "analgesic",
+      "name": "ketamine",
+      "dose": "50 mg",
+      "route": "IV",
+      "time": "0835",
+      "quote": "Ketamine 50 milligrams IV at 0835"
+    }
+  ],
+  "other_notes": [
+    "couldn't keep airway open, surgical cric at 0828",
+    "oxygen given through the cric",
+    "respirations assisted",
+    "pressure dressing on left leg only, right leg not bleeding"
+  ],
+  "first_responder_surname": "Hall",
+  "first_responder_first_name": "Chris",
+  "first_responder_last4": "4409"
+}

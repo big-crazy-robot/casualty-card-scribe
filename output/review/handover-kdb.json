@@ -1,0 +1,11 @@
+{
+  "warnings": [
+    "only 17 words recognised in 37 s of audio: most of this handover was not heard, the card is incomplete - a person must listen to the recording"
+  ],
+  "disagreements": [
+    "Resp rate: ElevenLabs has \"Three six one twenty-two\", the others have \"Recepts were\" and \"Resips were\" before 22, so I read it as \"resps were 22\" and took 22.",
+    "Time 0405: all three transcripts agree on the time. It is not clear whether it is the time of injury or the time of the observations. I took it as time of injury and left the vitals time blank."
+  ],
+  "dropped": [],
+  "problems": []
+}

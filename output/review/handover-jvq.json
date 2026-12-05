@@ -1,0 +1,11 @@
+{
+  "warnings": [],
+  "disagreements": [
+    "Battle roster: two transcripts give Delta Kilo 4091 (DK4091); one gives 'four zero nine oh one'. Took 4091 because two transcripts agree and a roster is two letters plus four digits.",
+    "Unit: 'two lungs', 'two LZ' and '2 Lance' sound like 2 Lancs, so wrote 2 Lancs.",
+    "Haemostatic: 'Celox' in two transcripts, 'C-locks' in one; took Celox, a haemostatic dressing.",
+    "TXA: 'TXA four' / 'TXA4' / 'TXA-4' in all three. Route was not clearly said, so left it blank."
+  ],
+  "dropped": [],
+  "problems": []
+}

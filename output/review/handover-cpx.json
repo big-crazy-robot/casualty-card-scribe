@@ -1,0 +1,9 @@
+{
+  "warnings": [],
+  "disagreements": [
+    "Last four: elevenlabs and openai say 'nine one zero four' (9104); assemblyai wrote '49104' which looks like a run-together of 'four' from the preceding words and 9104. Took 9104 as two of three agree and it is four digits.",
+    "Unit: 'One Mercian' / '1 Mercian' agreed; recorded as 1 Mercian."
+  ],
+  "dropped": [],
+  "problems": []
+}

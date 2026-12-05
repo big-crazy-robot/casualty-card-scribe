@@ -1,0 +1,27 @@
+---
+id: TASK-1NM8
+title: 'README for a founder'
+priority: P1
+status: RESOLVED
+module: docs
+area: ''
+batch: ''
+created: 2026-12-05
+closed:
+assignee: ''
+req: 'TASK:deliverables'
+source: ''
+---
+
+# TASK-1NM8 — README for a founder
+
+- **Goal:** step of PLAN.md, see the title.
+- **Done criteria:**
+  - README.md holds the result, method, decisions, failures and run steps.
+- **Log:**
+  - 05.12.2026 - done and verified in the session; RESOLVED, waiting for the developer to close.
+  - 2026-12-05 — created.
+
+## Screenshots
+
+None yet. Add one with `python management/new.py attach <id> <image> --note="what it shows"`.

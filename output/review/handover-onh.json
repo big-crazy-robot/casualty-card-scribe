@@ -1,0 +1,12 @@
+{
+  "warnings": [],
+  "disagreements": [
+    "Unit: 'three ARM detachment' (ElevenLabs), 'ORI med detachment' (OpenAI) and 'REME detachment' (AssemblyAI) all sound like REME; taken as REME.",
+    "Last four for casualty: ElevenLabs 'nine nine three one' and others 9931 agree; ElevenLabs 'allow' read as 'alert' per the other two transcripts.",
+    "Medic last four: ElevenLabs 'seven zero three six' agrees with 7036.",
+    "Plasma-Lyte time: first said 2130, then corrected to 2135; 2135 taken.",
+    "AssemblyAI 'O2 sat: 21-28' is the obs time 2128, as in the other two transcripts."
+  ],
+  "dropped": [],
+  "problems": []
+}

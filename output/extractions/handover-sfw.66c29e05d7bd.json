@@ -1,0 +1,80 @@
+{
+  "disagreements": [
+    "Last four: ElevenLabs 'two seven seven one two para' and AssemblyAI '27712 Para' vs OpenAI '2771, 2 para'; the unit is 2 Para and last four is 2771, with the '2' belonging to '2 Para'.",
+    "Injury site: ElevenLabs 'left knee' vs OpenAI and AssemblyAI 'left thigh'; took left thigh as two transcripts agree and it fits the repeated 'right thigh' through and through.",
+    "CAT time: OpenAI 0508 vs ElevenLabs and AssemblyAI 0518; took 0518 as two agree and it follows the injury time of 0515.",
+    "Time of injury corrected from 0505 to 0515 by the speaker."
+  ],
+  "casualty_surname": "Collins",
+  "casualty_first_name": "Dan",
+  "last4": "2771",
+  "battle_roster": "",
+  "gender": "M",
+  "service": "Army",
+  "unit": "2 Para",
+  "allergies": "",
+  "date": "",
+  "time_of_injury": "0515",
+  "evac": "priority",
+  "mechanisms": [
+    "gsw"
+  ],
+  "mechanism_other_text": "",
+  "injuries": [
+    {
+      "location": "left thigh",
+      "description": "GSW",
+      "body_part": "thigh",
+      "side": "left",
+      "quote": "left thigh, right thigh, through and through"
+    },
+    {
+      "location": "right thigh",
+      "description": "GSW, through and through",
+      "body_part": "thigh",
+      "side": "right",
+      "quote": "right thigh, through and through"
+    }
+  ],
+  "tourniquets": [
+    {
+      "site": "right_leg",
+      "type": "CAT",
+      "time": "0518",
+      "quote": "Cat right leg at oh five eighteen"
+    }
+  ],
+  "vitals": [
+    {
+      "time": "0522",
+      "pulse_rate": "112",
+      "pulse_site": "",
+      "bp_systolic": "118",
+      "bp_diastolic": "76",
+      "resp_rate": "22",
+      "spo2": "97",
+      "avpu": "A",
+      "pain": "8",
+      "quote": "OBs at oh five twenty-two. Pulse one twelve. BP one eighteen over, uh, over seventy-six. Resps twenty-two. Sats ninety-seven. Alert at pain eight."
+    }
+  ],
+  "treatments": [],
+  "dressing_other_type": "",
+  "hypothermia_prevention_type": "",
+  "medications": [
+    {
+      "category": "analgesic",
+      "name": "ketamine",
+      "dose": "50 mg",
+      "route": "IM",
+      "time": "0525",
+      "quote": "Fifty milligrams IM at oh five twenty-five."
+    }
+  ],
+  "other_notes": [
+    "morphine mentioned in error, corrected to ketamine"
+  ],
+  "first_responder_surname": "Wade",
+  "first_responder_first_name": "Sam",
+  "first_responder_last4": "8841"
+}

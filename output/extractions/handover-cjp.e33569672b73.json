@@ -1,0 +1,71 @@
+{
+  "disagreements": [
+    "Battle roster: transcripts read 'six to one one nine', 'six zero one one nine' and '6-119'; a roster number has four digits, so VA6119 was taken from the clean reading.",
+    "Injury side: the speaker said 'left' then corrected to the right knee and right leg, so the injury and the tourniquet are recorded as right.",
+    "BP systolic: 126 in two transcripts and 120 in one; 126 taken.",
+    "Time of injury: 'twelve sill' / '12 zero' / '12-cell' is unclear, so it was left blank."
+  ],
+  "casualty_surname": "",
+  "casualty_first_name": "",
+  "last4": "",
+  "battle_roster": "VA6119",
+  "gender": "M",
+  "service": "",
+  "unit": "",
+  "allergies": "",
+  "date": "",
+  "time_of_injury": "",
+  "evac": "priority",
+  "mechanisms": [
+    "rpg"
+  ],
+  "mechanism_other_text": "",
+  "injuries": [
+    {
+      "location": "right knee",
+      "description": "penetrating wound",
+      "body_part": "knee",
+      "side": "right",
+      "quote": "penetrating wound to the left knee"
+    }
+  ],
+  "tourniquets": [
+    {
+      "site": "right_leg",
+      "type": "CAT",
+      "time": "1205",
+      "quote": "Cat left leg at twelve oh five"
+    }
+  ],
+  "vitals": [
+    {
+      "time": "1208",
+      "pulse_rate": "104",
+      "pulse_site": "",
+      "bp_systolic": "126",
+      "bp_diastolic": "80",
+      "resp_rate": "20",
+      "spo2": "97",
+      "avpu": "A",
+      "pain": "6",
+      "quote": "Obs at twelve onto eight. Pulse one oh four. BP one hundred and twenty-six over eighty. Resps twenty. Sats ninety-seven. Alert pain six."
+    }
+  ],
+  "treatments": [],
+  "dressing_other_type": "",
+  "hypothermia_prevention_type": "",
+  "medications": [
+    {
+      "category": "analgesic",
+      "name": "fentanyl",
+      "dose": "800 mcg",
+      "route": "OTFC",
+      "time": "1210",
+      "quote": "Fentanyl lozenge eight hundred at twelve ten"
+    }
+  ],
+  "other_notes": [],
+  "first_responder_surname": "Penn",
+  "first_responder_first_name": "Alex",
+  "first_responder_last4": "2157"
+}

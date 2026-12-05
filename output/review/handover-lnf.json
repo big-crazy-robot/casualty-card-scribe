@@ -1,0 +1,13 @@
+{
+  "warnings": [],
+  "disagreements": [
+    "BP: first said 90/60, speaker corrected to 90 over 50; took 90/50.",
+    "Casualty last four: ElevenLabs 44480, OpenAI 44580, AssemblyAI 44480; took 44480 (two agree). It is five digits as said.",
+    "Responder last four: AssemblyAI 55593, other two 5593; took 5593 (two agree, four digits).",
+    "Casualty surname: OpenAI 'low', others 'Lowe'; took Lowe."
+  ],
+  "dropped": [],
+  "problems": [
+    "last4: blanked, '44480' is not a last4"
+  ]
+}

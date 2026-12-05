@@ -1,0 +1,31 @@
+[project]
+name = "casualty-card-scribe"
+version = "0.1.0"
+description = "Recorded casualty handovers to filled TCCC cards"
+requires-python = ">=3.14"
+dependencies = [
+    "httpx>=0.29",
+    "pydantic>=2.14",
+    "pymupdf>=1.28",
+    "python-dotenv>=1.2",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2",
+    "ruff>=0.17.6",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
+extend-exclude = [".claude", "management"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]

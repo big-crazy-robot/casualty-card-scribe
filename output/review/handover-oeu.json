@@ -1,0 +1,12 @@
+{
+  "warnings": [],
+  "disagreements": [
+    "Surname heard as 'Hart' (elevenlabs, assemblyai) vs 'heart' (openai); 'Hart' is the name that fits.",
+    "Unit heard as 'signals debt' (elevenlabs) vs 'signals det' (openai, assemblyai); taken as Signals Det, a detachment, not a regiment name.",
+    "Pulse 'one hundredth' (elevenlabs) read as 100; the other two say 100.",
+    "First responder last four: elevenlabs 'four zero eight eight', openai '4 0 8 8', assemblyai '4088'; all agree on 4088.",
+    "Pulse site: elevenlabs and openai place 'radial' with the pulse; assemblyai puts 'Radial' just before 'last 4', but it still belongs to the pulse."
+  ],
+  "dropped": [],
+  "problems": []
+}

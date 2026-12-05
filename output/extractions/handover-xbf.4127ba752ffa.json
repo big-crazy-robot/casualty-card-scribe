@@ -1,0 +1,76 @@
+{
+  "disagreements": [
+    "Casualty name: all transcripts say 'Corporal Lewis Mark'; taken as surname Lewis, first name Mark (rank Corporal not part of name).",
+    "Last four: '362L' (assemblyai/openai) vs 'three six two L' (elevenlabs); taken as 362L as said on its own.",
+    "Unit: 'Four Two Commando' / '42 Commando' agree; recorded as 42 Commando.",
+    "Pulse: elevenlabs 'one to sixteen', assemblyai '1 to 16', openai '116'; taken as 116 (possible value).",
+    "BP systolic: elevenlabs 'one to twelve', others 112; taken as 112.",
+    "Date: 'thirty-Arns October twenty twenty-six' garbled; openai and assemblyai give 30 October 2026.",
+    "openai 'T1 wound 1505' is a mishearing of 'time of wounding'; the other two transcripts say time of wounding 1505 and evac is priority.",
+    "First responder: 'Marine Cole Tyler' (elevenlabs, assemblyai) vs 'Marine call, Tyler' (openai); taken as surname Cole, first name Tyler.",
+    "Last four of first responder: 'six two zero eight' / '6208' agree: 6208."
+  ],
+  "casualty_surname": "Lewis",
+  "casualty_first_name": "Mark",
+  "last4": "362L",
+  "battle_roster": "",
+  "gender": "M",
+  "service": "Royal Marines",
+  "unit": "42 Commando",
+  "allergies": "",
+  "date": "30-OCT-26",
+  "time_of_injury": "1505",
+  "evac": "priority",
+  "mechanisms": [
+    "gsw"
+  ],
+  "mechanism_other_text": "",
+  "injuries": [
+    {
+      "location": "right upper arm",
+      "description": "GSW",
+      "body_part": "upper arm",
+      "side": "right",
+      "quote": "wound to the left, correction right, upper arm"
+    }
+  ],
+  "tourniquets": [
+    {
+      "site": "right_arm",
+      "type": "CAT",
+      "time": "1510",
+      "quote": "CAT tourniquet right arm at 15:10"
+    }
+  ],
+  "vitals": [
+    {
+      "time": "1512",
+      "pulse_rate": "116",
+      "pulse_site": "radial",
+      "bp_systolic": "112",
+      "bp_diastolic": "72",
+      "resp_rate": "22",
+      "spo2": "97",
+      "avpu": "A",
+      "pain": "7",
+      "quote": "OBS at 15:12, radial pulse 116, BP 112 over 72, resp 22, sats 97, alert, pain 7"
+    }
+  ],
+  "treatments": [],
+  "dressing_other_type": "",
+  "hypothermia_prevention_type": "",
+  "medications": [
+    {
+      "category": "analgesic",
+      "name": "fentanyl",
+      "dose": "800 mcg",
+      "route": "OTFC",
+      "time": "1515",
+      "quote": "fentanyl lozenge 800 micrograms at 15:15"
+    }
+  ],
+  "other_notes": [],
+  "first_responder_surname": "Cole",
+  "first_responder_first_name": "Tyler",
+  "first_responder_last4": "6208"
+}

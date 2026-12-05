@@ -1,0 +1,18 @@
+{
+  "warnings": [],
+  "disagreements": [
+    "Casualty name: all transcripts say 'Corporal Lewis Mark'; taken as surname Lewis, first name Mark (rank Corporal not part of name).",
+    "Last four: '362L' (assemblyai/openai) vs 'three six two L' (elevenlabs); taken as 362L as said on its own.",
+    "Unit: 'Four Two Commando' / '42 Commando' agree; recorded as 42 Commando.",
+    "Pulse: elevenlabs 'one to sixteen', assemblyai '1 to 16', openai '116'; taken as 116 (possible value).",
+    "BP systolic: elevenlabs 'one to twelve', others 112; taken as 112.",
+    "Date: 'thirty-Arns October twenty twenty-six' garbled; openai and assemblyai give 30 October 2026.",
+    "openai 'T1 wound 1505' is a mishearing of 'time of wounding'; the other two transcripts say time of wounding 1505 and evac is priority.",
+    "First responder: 'Marine Cole Tyler' (elevenlabs, assemblyai) vs 'Marine call, Tyler' (openai); taken as surname Cole, first name Tyler.",
+    "Last four of first responder: 'six two zero eight' / '6208' agree: 6208."
+  ],
+  "dropped": [],
+  "problems": [
+    "last4: blanked, '362L' is not a last4"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "disagreements": [
+    "Transcripts differ only in formatting (thirteen oh five / 1305 / 13:05) and spelling (gray/grey); all read as 1305. No substantive disagreement."
+  ],
+  "casualty_surname": "",
+  "casualty_first_name": "",
+  "last4": "",
+  "battle_roster": "",
+  "gender": "M",
+  "service": "",
+  "unit": "",
+  "allergies": "",
+  "date": "",
+  "time_of_injury": "1305",
+  "evac": "urgent",
+  "mechanisms": [
+    "gsw"
+  ],
+  "mechanism_other_text": "",
+  "injuries": [
+    {
+      "location": "abdomen",
+      "description": "GSW",
+      "body_part": "abdomen",
+      "side": "none",
+      "quote": "GSW to the abdomen"
+    }
+  ],
+  "tourniquets": [],
+  "vitals": [
+    {
+      "time": "",
+      "pulse_rate": "132",
+      "pulse_site": "",
+      "bp_systolic": "",
+      "bp_diastolic": "",
+      "resp_rate": "",
+      "spo2": "",
+      "avpu": "",
+      "pain": "",
+      "quote": "Pulse 132."
+    }
+  ],
+  "treatments": [],
+  "dressing_other_type": "",
+  "hypothermia_prevention_type": "",
+  "medications": [],
+  "other_notes": [
+    "BP not obtained",
+    "going grey",
+    "ertapenem drawn up, not given yet"
+  ],
+  "first_responder_surname": "",
+  "first_responder_first_name": "",
+  "first_responder_last4": ""
+}

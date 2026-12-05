@@ -1,0 +1,76 @@
+{
+  "disagreements": [
+    "Vehicle: elevenlabs and assemblyai say \"coyote\" (a real vehicle, Coyote), openai says \"car\"; took Coyote rollover.",
+    "Ketamine time: elevenlabs \"sixteen Bruce\", openai \"sixteen oh two\", assemblyai \"16:00\"; \"oh two\" fits the garbled \"Bruce\"/\"zero two\" best, taken as 1602.",
+    "Ketamine route: elevenlabs and assemblyai say \"in\", openai says \"IN\"; taken as IN (intranasal).",
+    "Ketamine dose: transcripts say 30 mg, then a read-back of \"13 mg\" followed by \"negative, 30 mg\", so the correction confirms 30 mg."
+  ],
+  "casualty_surname": "Webb",
+  "casualty_first_name": "Laura",
+  "last4": "4199",
+  "battle_roster": "",
+  "gender": "F",
+  "service": "Army",
+  "unit": "16 Signal Regiment",
+  "allergies": "",
+  "date": "",
+  "time_of_injury": "1545",
+  "evac": "routine",
+  "mechanisms": [
+    "mvc"
+  ],
+  "mechanism_other_text": "",
+  "injuries": [
+    {
+      "location": "right forearm",
+      "description": "suspected fracture",
+      "body_part": "forearm",
+      "side": "right",
+      "quote": "Suspected broken right forearm"
+    },
+    {
+      "location": "over the right eye",
+      "description": "cut",
+      "body_part": "eye",
+      "side": "right",
+      "quote": "a cut over the right eye"
+    }
+  ],
+  "tourniquets": [],
+  "vitals": [
+    {
+      "time": "1555",
+      "pulse_rate": "90",
+      "pulse_site": "radial",
+      "bp_systolic": "132",
+      "bp_diastolic": "84",
+      "resp_rate": "18",
+      "spo2": "99",
+      "avpu": "A",
+      "pain": "7",
+      "quote": "Obs at fifteen fifty-five: pulse ninety radial, BP one thirty-two over eighty-four, resps eighteen, sats ninety-nine, alert, pain seven."
+    }
+  ],
+  "treatments": [
+    "splint"
+  ],
+  "dressing_other_type": "",
+  "hypothermia_prevention_type": "",
+  "medications": [
+    {
+      "category": "analgesic",
+      "name": "ketamine",
+      "dose": "30 mg",
+      "route": "IN",
+      "time": "1602",
+      "quote": "Ketamine thirty milligrams IN at sixteen oh two."
+    }
+  ],
+  "other_notes": [
+    "Coyote rollover",
+    "SAM splint on right forearm"
+  ],
+  "first_responder_surname": "",
+  "first_responder_first_name": "",
+  "first_responder_last4": ""
+}

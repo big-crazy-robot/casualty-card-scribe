@@ -1,0 +1,82 @@
+{
+  "disagreements": [
+    "Time of wounding: ElevenLabs and OpenAI say 1110, AssemblyAI says 11:20 (the same time as the blood). Took 1110 because two of three agree.",
+    "First responder: ElevenLabs and OpenAI give 'Reese, Owen' (surname, first name); AssemblyAI gives 'Rhys Owen'. Took surname Reese, first name Owen.",
+    "Tourniquet times of 1102 and 1106 are earlier than the stated time of wounding (1110). All three transcripts agree on them, so they are recorded as said."
+  ],
+  "casualty_surname": "Hughes",
+  "casualty_first_name": "",
+  "last4": "",
+  "battle_roster": "LH3088",
+  "gender": "M",
+  "service": "",
+  "unit": "",
+  "allergies": "",
+  "date": "",
+  "time_of_injury": "1110",
+  "evac": "urgent",
+  "mechanisms": [
+    "landmine"
+  ],
+  "mechanism_other_text": "",
+  "injuries": [
+    {
+      "location": "right foot up to mid-shin",
+      "description": "traumatic amputation, mangled",
+      "body_part": "leg below knee",
+      "side": "right",
+      "quote": "Right foot is gone, mangled up to mid-shin."
+    }
+  ],
+  "tourniquets": [
+    {
+      "site": "right_leg",
+      "type": "CAT",
+      "time": "1102",
+      "quote": "a CAT high and tight at eleven oh two"
+    },
+    {
+      "site": "right_leg",
+      "type": "CAT",
+      "time": "1106",
+      "quote": "a second CAT just below it at eleven oh six"
+    }
+  ],
+  "vitals": [
+    {
+      "time": "1115",
+      "pulse_rate": "140",
+      "pulse_site": "carotid",
+      "bp_systolic": "",
+      "bp_diastolic": "",
+      "resp_rate": "32",
+      "spo2": "",
+      "avpu": "P",
+      "pain": "",
+      "quote": "Pulse one hundred and forty, carotid, no radial, BP not recordable, resps thirty-two, responds to pain only. That's at eleven fifteen."
+    }
+  ],
+  "treatments": [
+    "dressing_hemostatic"
+  ],
+  "dressing_other_type": "",
+  "hypothermia_prevention_type": "",
+  "medications": [
+    {
+      "category": "blood",
+      "name": "whole blood",
+      "dose": "1 unit",
+      "route": "IO",
+      "time": "1120",
+      "quote": "One unit of whole blood through the IO at eleven twenty"
+    }
+  ],
+  "other_notes": [
+    "no radial pulse",
+    "BP not recordable",
+    "wound packed with Celox"
+  ],
+  "first_responder_surname": "Reese",
+  "first_responder_first_name": "Owen",
+  "first_responder_last4": "9044"
+}

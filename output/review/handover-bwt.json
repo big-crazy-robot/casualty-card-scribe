@@ -1,0 +1,9 @@
+{
+  "warnings": [],
+  "disagreements": [
+    "Unit: elevenlabs 'two Yorks', openai '2 B OX', assemblyai '2B Yorks'; taken as 2 Yorks since all sound like a Yorks battalion.",
+    "Carotid pulse: elevenlabs and openai say 140, assemblyai says 130; took 140 as two of three transcripts agree."
+  ],
+  "dropped": [],
+  "problems": []
+}

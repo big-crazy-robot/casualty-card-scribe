@@ -1,0 +1,9 @@
+{
+  "warnings": [],
+  "disagreements": [
+    "Casualty first name: elevenlabs and assemblyai say \"Nisha\", openai says \"Misha\"; took \"Nisha\" as two of three agree.",
+    "TXA route: elevenlabs \"I4\" and assemblyai \"TXAI-4\" are garbles of \"IV\"; openai says IV, so took IV."
+  ],
+  "dropped": [],
+  "problems": []
+}

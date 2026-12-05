@@ -1,0 +1,89 @@
+{
+  "disagreements": [
+    "Time of injury: elevenlabs '03240', openai 'zero three two forty', assemblyai '0340'; took 0340 as the only valid time and consistent with signs at 0348.",
+    "Whole blood time: elevenlabs 'via 0405', openai '0 4 0 5', assemblyai '0495' (not a valid time); took 0405. Route said as 'via' or 'V' is unclear, so route left blank.",
+    "Fentanyl time: '03.50' in two transcripts, '3.50' in the third; took 0350.",
+    "Last four of casualty: elevenlabs and openai 'one five zero five'/'one five oh five', assemblyai 1505; all agree on 1505.",
+    "Unit: '4th Regiment Royal Artillery' taken as 4 RA (4th Regiment Royal Artillery).",
+    "Resp rate: openai 'RISP' read as resp."
+  ],
+  "casualty_surname": "Shaw",
+  "casualty_first_name": "Ben",
+  "last4": "1505",
+  "battle_roster": "",
+  "gender": "M",
+  "service": "Army",
+  "unit": "4th Regiment Royal Artillery",
+  "allergies": "",
+  "date": "30-OCT-26",
+  "time_of_injury": "0340",
+  "evac": "urgent",
+  "mechanisms": [
+    "mvc"
+  ],
+  "mechanism_other_text": "",
+  "injuries": [
+    {
+      "location": "pelvis",
+      "description": "crushed, unstable when gently pressed",
+      "body_part": "pelvis",
+      "side": "none",
+      "quote": "crushed pelvis, unstable when gently pressed"
+    }
+  ],
+  "tourniquets": [],
+  "vitals": [
+    {
+      "time": "0348",
+      "pulse_rate": "130",
+      "pulse_site": "radial",
+      "bp_systolic": "88",
+      "bp_diastolic": "54",
+      "resp_rate": "26",
+      "spo2": "96",
+      "avpu": "A",
+      "pain": "9",
+      "quote": "Signs at 0348, radial pulse 130, BP 88/54, resp 26, sats 96, alert. Pain: 9."
+    },
+    {
+      "time": "0450",
+      "pulse_rate": "160",
+      "pulse_site": "radial",
+      "bp_systolic": "98",
+      "bp_diastolic": "62",
+      "resp_rate": "22",
+      "spo2": "97",
+      "avpu": "A",
+      "pain": "6",
+      "quote": "Repeat at 0450. Radial pulse 160. BP 98/62. Resp 22. Sats 97. Alert. Pain 6."
+    }
+  ],
+  "treatments": [],
+  "dressing_other_type": "",
+  "hypothermia_prevention_type": "",
+  "medications": [
+    {
+      "category": "analgesic",
+      "name": "fentanyl",
+      "dose": "800 mcg",
+      "route": "OTFC",
+      "time": "0350",
+      "quote": "fentanyl 800 micrograms lozenge 03.50"
+    },
+    {
+      "category": "blood",
+      "name": "whole blood",
+      "dose": "1 unit",
+      "route": "",
+      "time": "0405",
+      "quote": "one unit of whole blood via 0 4 0 5"
+    }
+  ],
+  "other_notes": [
+    "hit by reversing Mastiff on the gun line",
+    "pelvic binder on"
+  ],
+  "first_responder_surname": "Lyle",
+  "first_responder_first_name": "Owen",
+  "first_responder_last4": "6052"
+}

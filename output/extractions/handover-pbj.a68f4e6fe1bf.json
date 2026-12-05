@@ -1,0 +1,64 @@
+{
+  "disagreements": [
+    "Fentanyl lollipop time: two transcripts say 0855 and one says 0850; took 0855 (majority).",
+    "One transcript renders TXA as \"TXL\"; took TXA (the other two agree and it fits the two 1 g doses).",
+    "\"Moxie\"/\"Moxi\" taken as moxifloxacin, an oral antibiotic given at 400; the dose unit is not said, so 400 mg is assumed. \"Same time\" taken as the fentanyl time, 0855."
+  ],
+  "casualty_surname": "",
+  "casualty_first_name": "",
+  "last4": "",
+  "battle_roster": "",
+  "gender": "",
+  "service": "",
+  "unit": "",
+  "allergies": "",
+  "date": "",
+  "time_of_injury": "",
+  "evac": "",
+  "mechanisms": [],
+  "mechanism_other_text": "",
+  "injuries": [],
+  "tourniquets": [],
+  "vitals": [],
+  "treatments": [],
+  "dressing_other_type": "",
+  "hypothermia_prevention_type": "",
+  "medications": [
+    {
+      "category": "other",
+      "name": "TXA",
+      "dose": "1 g",
+      "route": "",
+      "time": "0900",
+      "quote": "TXA, a gram at 0900"
+    },
+    {
+      "category": "other",
+      "name": "TXA",
+      "dose": "1 g",
+      "route": "",
+      "time": "0920",
+      "quote": "a second gram at 0920"
+    },
+    {
+      "category": "analgesic",
+      "name": "fentanyl",
+      "dose": "",
+      "route": "OTFC",
+      "time": "0855",
+      "quote": "Fentanyl lollipop at 0855"
+    },
+    {
+      "category": "antibiotic",
+      "name": "moxifloxacin",
+      "dose": "400 mg",
+      "route": "PO",
+      "time": "0855",
+      "quote": "Moxie 400 by mouth same time"
+    }
+  ],
+  "other_notes": [],
+  "first_responder_surname": "",
+  "first_responder_first_name": "",
+  "first_responder_last4": ""
+}

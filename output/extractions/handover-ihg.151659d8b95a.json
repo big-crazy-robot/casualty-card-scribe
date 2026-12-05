@@ -1,0 +1,108 @@
+{
+  "disagreements": [
+    "Unit: all transcripts say 'one unit' with no recognisable unit name; left blank.",
+    "Systolic BP: 90 (elevenlabs) vs 92 (openai, assemblyai); took 92 as two of three agree.",
+    "Sats: 94 (elevenlabs, openai) vs 95 (assemblyai); took 94 as two of three agree.",
+    "Left leg TQ time: 1420 (elevenlabs, assemblyai) vs 1422 (openai); took 1420.",
+    "Right thigh TQ time: 1428 (elevenlabs), 1424 (openai), 1425 (assemblyai); no agreement, left blank.",
+    "Haemostatic dressing: 'Quicksand' (elevenlabs) is a garble of QuikClot; 'hemostatic gauze' in openai; treated as haemostatic dressing. No time taken since only elevenlabs gives 1430 for it.",
+    "Fentanyl dose: 800 micrograms (elevenlabs, openai) vs '8 mg' (assemblyai); took 800 mcg as lozenge dose is 800 mcg.",
+    "Last four of first responder: 33319 (elevenlabs), 334 (openai, incomplete), 3331 (assemblyai); took 3319? Elevenlabs says 'three three one nine' which is 3319; assemblyai '3331' and openai '3 3 4' are partial/garbled, so took 3319.",
+    "Hypothermia prevention: 'hypertonic wound dressing' (elevenlabs), 'thermal blanket' (openai), 'hypothermic protection kit' (assemblyai); taken as hypothermia prevention with thermal blanket as the clearest reading.",
+    "Response level: 'Response to voice' in all; AVPU V.",
+    "Casualty name not given; 'fragment event 22' and 'McCain' are garbles and ignored."
+  ],
+  "casualty_surname": "",
+  "casualty_first_name": "",
+  "last4": "",
+  "battle_roster": "JS4417",
+  "gender": "M",
+  "service": "Army",
+  "unit": "",
+  "allergies": "",
+  "date": "03-NOV-26",
+  "time_of_injury": "1420",
+  "evac": "urgent",
+  "mechanisms": [
+    "ied"
+  ],
+  "mechanism_other_text": "",
+  "injuries": [
+    {
+      "location": "left leg below knee",
+      "description": "traumatic amputation",
+      "body_part": "leg below knee",
+      "side": "left",
+      "quote": "traumatic amputation of the left leg below the knee"
+    },
+    {
+      "location": "right thigh",
+      "description": "heavy bleeding wound",
+      "body_part": "thigh",
+      "side": "right",
+      "quote": "heavy bleeding from the wound to the right thigh"
+    }
+  ],
+  "tourniquets": [
+    {
+      "site": "left_leg",
+      "type": "CAT",
+      "time": "1420",
+      "quote": "CAT tourniquet left leg at 1420"
+    },
+    {
+      "site": "right_leg",
+      "type": "CAT",
+      "time": "",
+      "quote": "Second CAT on the right thigh at 1428"
+    }
+  ],
+  "vitals": [
+    {
+      "time": "1428",
+      "pulse_rate": "128",
+      "pulse_site": "radial",
+      "bp_systolic": "92",
+      "bp_diastolic": "58",
+      "resp_rate": "26",
+      "spo2": "94",
+      "avpu": "V",
+      "pain": "9",
+      "quote": "Signs at 1428, radial pulse 128, BP 90/58, respirs 26, sats 94. Response to voice, pain 9 out of 10."
+    }
+  ],
+  "treatments": [
+    "dressing_hemostatic",
+    "combat_pill_pack",
+    "hypothermia_prevention"
+  ],
+  "dressing_other_type": "",
+  "hypothermia_prevention_type": "thermal blanket",
+  "medications": [
+    {
+      "category": "analgesic",
+      "name": "fentanyl",
+      "dose": "800 mcg",
+      "route": "OTFC",
+      "time": "1430",
+      "quote": "Fentanyl lozenge 800 micrograms at 1430."
+    },
+    {
+      "category": "other",
+      "name": "TXA",
+      "dose": "2 g",
+      "route": "IV",
+      "time": "1435",
+      "quote": "two grams TXA IV at 14:35"
+    }
+  ],
+  "other_notes": [
+    "IED strike on dismounted foot patrol",
+    "TQ time for right thigh uncertain",
+    "casualty name not given",
+    "unit not stated"
+  ],
+  "first_responder_surname": "Jones",
+  "first_responder_first_name": "",
+  "first_responder_last4": "3319"
+}

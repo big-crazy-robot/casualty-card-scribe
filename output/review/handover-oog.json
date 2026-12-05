@@ -1,0 +1,9 @@
+{
+  "warnings": [],
+  "disagreements": [
+    "Time of repeat observations: ElevenLabs says 0930, OpenAI says 1015, AssemblyAI says 0925. Took 0930, which comes after the 0925 ertapenem and is the reading closest to the other two.",
+    "Last four: ElevenLabs and OpenAI both give 2906, which matches AssemblyAI. First responder last four is 5019 in all three."
+  ],
+  "dropped": [],
+  "problems": []
+}

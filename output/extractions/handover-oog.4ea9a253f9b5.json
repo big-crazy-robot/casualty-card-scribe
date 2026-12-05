@@ -1,0 +1,90 @@
+{
+  "disagreements": [
+    "Time of repeat observations: ElevenLabs says 0930, OpenAI says 1015, AssemblyAI says 0925. Took 0930, which comes after the 0925 ertapenem and is the reading closest to the other two.",
+    "Last four: ElevenLabs and OpenAI both give 2906, which matches AssemblyAI. First responder last four is 5019 in all three."
+  ],
+  "casualty_surname": "Davis",
+  "casualty_first_name": "Reese",
+  "last4": "2906",
+  "battle_roster": "",
+  "gender": "M",
+  "service": "Army",
+  "unit": "2 Platoon, B Company",
+  "allergies": "NKA",
+  "date": "",
+  "time_of_injury": "0905",
+  "evac": "urgent",
+  "mechanisms": [
+    "gsw"
+  ],
+  "mechanism_other_text": "",
+  "injuries": [
+    {
+      "location": "right upper chest",
+      "description": "GSW entry wound",
+      "body_part": "upper chest",
+      "side": "right",
+      "quote": "single GSW to the right upper chest"
+    },
+    {
+      "location": "right upper back",
+      "description": "GSW exit wound",
+      "body_part": "upper back",
+      "side": "right",
+      "quote": "an exit wound in the right upper back"
+    }
+  ],
+  "tourniquets": [],
+  "vitals": [
+    {
+      "time": "0910",
+      "pulse_rate": "118",
+      "pulse_site": "radial",
+      "bp_systolic": "",
+      "bp_diastolic": "",
+      "resp_rate": "30",
+      "spo2": "88",
+      "avpu": "A",
+      "pain": "7",
+      "quote": "Signs at 0910: radial pulse 118, respirations 30, and labored, sats 88 on air, alert, pain 7 out of 10."
+    },
+    {
+      "time": "0930",
+      "pulse_rate": "106",
+      "pulse_site": "radial",
+      "bp_systolic": "110",
+      "bp_diastolic": "70",
+      "resp_rate": "24",
+      "spo2": "95",
+      "avpu": "A",
+      "pain": "",
+      "quote": "radial pulse 106, BP 110 over 70, resps 24, sats 95, alert"
+    }
+  ],
+  "treatments": [
+    "breathing_chest_seal",
+    "breathing_needle_d",
+    "airway_npa",
+    "breathing_o2"
+  ],
+  "dressing_other_type": "",
+  "hypothermia_prevention_type": "",
+  "medications": [
+    {
+      "category": "antibiotic",
+      "name": "ertapenem",
+      "dose": "1 g",
+      "route": "IV",
+      "time": "0925",
+      "quote": "ertapenem 1 gram IV at 0925"
+    }
+  ],
+  "other_notes": [
+    "respirations labored",
+    "vented chest seals on entry and exit wounds",
+    "needle decompression right chest at 0912"
+  ],
+  "first_responder_surname": "Nash",
+  "first_responder_first_name": "Kieran",
+  "first_responder_last4": "5019"
+}

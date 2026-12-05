@@ -1,0 +1,75 @@
+{
+  "disagreements": [
+    "Pulse at 0625: elevenlabs heard 108, the other two heard 128; took 128 as the majority reading.",
+    "Unit: elevenlabs heard 'forty-five commander', the others '45 Commando'; took 45 Commando (Royal Marines).",
+    "Second set: assemblyai wrote 'SpO2 26' but the other two transcripts give resp rate 26 followed by sats 92; took resp rate 26.",
+    "Chest seal was said then retracted (ran out of seals); recorded as pressure dressing only.",
+    "Casualty surname: openai 'scribble bell' is a mishearing of 'Corporal Bell'; took Bell."
+  ],
+  "casualty_surname": "Bell",
+  "casualty_first_name": "Adam",
+  "last4": "0061",
+  "battle_roster": "",
+  "gender": "M",
+  "service": "Royal Marines",
+  "unit": "45 Commando",
+  "allergies": "",
+  "date": "",
+  "time_of_injury": "0620",
+  "evac": "urgent",
+  "mechanisms": [
+    "gsw"
+  ],
+  "mechanism_other_text": "",
+  "injuries": [
+    {
+      "location": "right chest",
+      "description": "GSW",
+      "body_part": "chest",
+      "side": "right",
+      "quote": "GSW right chest"
+    }
+  ],
+  "tourniquets": [],
+  "vitals": [
+    {
+      "time": "0625",
+      "pulse_rate": "128",
+      "pulse_site": "radial",
+      "bp_systolic": "",
+      "bp_diastolic": "",
+      "resp_rate": "34",
+      "spo2": "86",
+      "avpu": "V",
+      "pain": "",
+      "quote": "Obs at 0625, pulse 128 radial."
+    },
+    {
+      "time": "0640",
+      "pulse_rate": "118",
+      "pulse_site": "radial",
+      "bp_systolic": "",
+      "bp_diastolic": "",
+      "resp_rate": "26",
+      "spo2": "92",
+      "avpu": "A",
+      "pain": "",
+      "quote": "Obs again at 0640, pulse 118 radial, resp rate 26, sats 92, alert now."
+    }
+  ],
+  "treatments": [
+    "dressing_pressure",
+    "breathing_needle_d"
+  ],
+  "dressing_other_type": "",
+  "hypothermia_prevention_type": "",
+  "medications": [],
+  "other_notes": [
+    "chest seal not applied (ran out of seals)",
+    "needle decompression right side at 0630",
+    "BP not taken"
+  ],
+  "first_responder_surname": "",
+  "first_responder_first_name": "",
+  "first_responder_last4": ""
+}

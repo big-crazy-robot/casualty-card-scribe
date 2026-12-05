@@ -1,0 +1,69 @@
+{
+  "disagreements": [
+    "Casualty first name: 'Sara' (elevenlabs, assemblyai) vs 'Sarah' (openai); took 'Sara' as two of three agree.",
+    "Casualty last four: 'six one three zero' / 6130 (elevenlabs, openai) vs '46130' (assemblyai, likely 'four' merged from 'last four'); took 6130.",
+    "First responder last four: 'eight one seven seven' / 8177 vs '48177' (assemblyai); took 8177 for same reason.",
+    "Resp rate: 'RR SPS twenty' and 're-SBS 20' are garbles of 'RR'; assemblyai 'resp 20'; took 20."
+  ],
+  "casualty_surname": "Ahmed",
+  "casualty_first_name": "Sara",
+  "last4": "6130",
+  "battle_roster": "",
+  "gender": "F",
+  "service": "Army",
+  "unit": "9 Regiment RLC",
+  "allergies": "",
+  "date": "30-OCT-26",
+  "time_of_injury": "1945",
+  "evac": "routine",
+  "mechanisms": [
+    "mvc"
+  ],
+  "mechanism_other_text": "",
+  "injuries": [
+    {
+      "location": "left collarbone",
+      "description": "obvious deformity",
+      "body_part": "collarbone",
+      "side": "left",
+      "quote": "She's got an obvious deformity of the left collarbone"
+    },
+    {
+      "location": "left side",
+      "description": "grazes",
+      "body_part": "unknown",
+      "side": "left",
+      "quote": "grazes down her left side"
+    }
+  ],
+  "tourniquets": [],
+  "vitals": [
+    {
+      "time": "2005",
+      "pulse_rate": "88",
+      "pulse_site": "radial",
+      "bp_systolic": "118",
+      "bp_diastolic": "74",
+      "resp_rate": "20",
+      "spo2": "97",
+      "avpu": "A",
+      "pain": "5",
+      "quote": "OBS first taken at 20:05, radial pulse 88, BP 118 over 74, re-SBS 20, sats 97, alert, pain 5 out of 10."
+    }
+  ],
+  "treatments": [
+    "combat_pill_pack",
+    "splint"
+  ],
+  "dressing_other_type": "",
+  "hypothermia_prevention_type": "",
+  "medications": [],
+  "other_notes": [
+    "vehicle rollover, casualty was driving",
+    "left arm in sling",
+    "combat pill pack taken at 1955"
+  ],
+  "first_responder_surname": "Fox",
+  "first_responder_first_name": "Jamie",
+  "first_responder_last4": "8177"
+}

@@ -1,0 +1,10 @@
+{
+  "warnings": [],
+  "disagreements": [
+    "Casualty last four: elevenlabs has 'one two one seven two six', the other two have 1176; took 1176 because two transcripts agree and it is the four-digit form.",
+    "Respiratory rate: openai has 'reassess 24 assisted' and assemblyai has 'Respairs 24 assisted'; took 'resps 24 assisted' from elevenlabs.",
+    "Pressure dressings: first said on both legs, then corrected to the left leg only; recorded as pressure dressing on the left leg only."
+  ],
+  "dropped": [],
+  "problems": []
+}

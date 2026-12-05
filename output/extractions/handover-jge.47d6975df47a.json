@@ -1,0 +1,70 @@
+{
+  "disagreements": [
+    "Route of TXA: two transcripts say \"TXA-4\", one says \"TXA IV\"; \"IV\" taken as the route as it fits the drug and a mishearing of \"IV\" as \"4\".",
+    "Fentanyl lozenge dose not said; left empty."
+  ],
+  "casualty_surname": "",
+  "casualty_first_name": "",
+  "last4": "",
+  "battle_roster": "",
+  "gender": "F",
+  "service": "",
+  "unit": "",
+  "allergies": "",
+  "date": "",
+  "time_of_injury": "",
+  "evac": "",
+  "mechanisms": [],
+  "mechanism_other_text": "",
+  "injuries": [],
+  "tourniquets": [
+    {
+      "site": "left_arm",
+      "type": "",
+      "time": "",
+      "quote": "Tourniquet on the left arm"
+    }
+  ],
+  "vitals": [
+    {
+      "time": "",
+      "pulse_rate": "130",
+      "pulse_site": "",
+      "bp_systolic": "",
+      "bp_diastolic": "",
+      "resp_rate": "",
+      "spo2": "",
+      "avpu": "",
+      "pain": "",
+      "quote": "Pulse 130."
+    }
+  ],
+  "treatments": [],
+  "dressing_other_type": "",
+  "hypothermia_prevention_type": "",
+  "medications": [
+    {
+      "category": "analgesic",
+      "name": "fentanyl",
+      "dose": "",
+      "route": "OTFC",
+      "time": "",
+      "quote": "She's, she's had a fentanyl lozenge, um, not sure on the time"
+    },
+    {
+      "category": "other",
+      "name": "TXA",
+      "dose": "1 g",
+      "route": "IV",
+      "time": "1820",
+      "quote": "a gram of TXA IV at eighteen twenty"
+    }
+  ],
+  "other_notes": [
+    "TQ time unknown",
+    "fentanyl lozenge time not known"
+  ],
+  "first_responder_surname": "",
+  "first_responder_first_name": "",
+  "first_responder_last4": ""
+}

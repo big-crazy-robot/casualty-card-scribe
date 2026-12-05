@@ -1,0 +1,10 @@
+{
+  "warnings": [],
+  "disagreements": [
+    "Unit: transcripts read 'one lance' / '1 LANCS' / '1 Lance'; all sound like 1 Lancs, so 1 Lancs was taken.",
+    "Route of TXA: one transcript says 'TXA four', another 'TXA-4', the third 'TXA IV'; 'four' is a mishearing of 'IV', so IV was taken.",
+    "Pulse 28 was corrected by the speaker to resps 28; the pulse is 132."
+  ],
+  "dropped": [],
+  "problems": []
+}

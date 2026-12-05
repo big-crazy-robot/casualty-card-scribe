@@ -1,0 +1,11 @@
+{
+  "warnings": [],
+  "disagreements": [
+    "Date: one transcript has '30 Warns October', the other two have 31 October; took 31-OCT-26.",
+    "First responder last four: 'two six six L', '2660' and '266 now' sound like 'two six six nil', so took 2660.",
+    "'Cat A left' in one transcript is the CAT tourniquet (the others say 'CATs left'), not an evac category; evac is urgent from the opening 'Urgent, urgent'.",
+    "'OOBs' in one transcript is 'obs' (observations)."
+  ],
+  "dropped": [],
+  "problems": []
+}

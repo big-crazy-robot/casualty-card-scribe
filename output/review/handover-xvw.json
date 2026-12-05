@@ -1,0 +1,11 @@
+{
+  "warnings": [],
+  "disagreements": [
+    "Pulse: ElevenLabs says 'one-sixty', OpenAI says 116, AssemblyAI says '1 to 16'; took 116 as two transcripts support it (one one six).",
+    "Last four: ElevenLabs 'seven nuro zero seven', OpenAI 'seven zero zero seven', AssemblyAI '7 neuro 07'; 'nuro'/'neuro' is a mishearing of 'zero', so took 7007.",
+    "Second tourniquet was said then retracted ('no, we didn't need a second one'); only the right leg CAT recorded.",
+    "Date not said, left blank."
+  ],
+  "dropped": [],
+  "problems": []
+}

@@ -1,0 +1,94 @@
+{
+  "disagreements": [
+    "First responder's last four: transcripts read \"two two two N static five\" / \"222 and static at 5\"; took 2225, treating \"N static\" / \"and static\" as radio static between the digits.",
+    "Battle roster given as Mike Tango 7703 (spoken \"seven seven zero three\" in two transcripts, 7703 in the third); no disagreement on the digits."
+  ],
+  "casualty_surname": "",
+  "casualty_first_name": "",
+  "last4": "",
+  "battle_roster": "MT7703",
+  "gender": "M",
+  "service": "Army",
+  "unit": "Queen's Royal Hussars",
+  "allergies": "",
+  "date": "",
+  "time_of_injury": "1640",
+  "evac": "priority",
+  "mechanisms": [
+    "rpg",
+    "burn"
+  ],
+  "mechanism_other_text": "",
+  "injuries": [
+    {
+      "location": "face",
+      "description": "burns",
+      "body_part": "face",
+      "side": "none",
+      "quote": "burns to the face and both hands"
+    },
+    {
+      "location": "both hands",
+      "description": "burns",
+      "body_part": "hand",
+      "side": "both",
+      "quote": "burns to the face and both hands"
+    },
+    {
+      "location": "right eye",
+      "description": "penetrating injury",
+      "body_part": "eye",
+      "side": "right",
+      "quote": "a penetrating injury to the right eye"
+    }
+  ],
+  "tourniquets": [],
+  "vitals": [
+    {
+      "time": "1650",
+      "pulse_rate": "104",
+      "pulse_site": "radial",
+      "bp_systolic": "128",
+      "bp_diastolic": "80",
+      "resp_rate": "22",
+      "spo2": "97",
+      "avpu": "A",
+      "pain": "6",
+      "quote": "radial pulse one oh four, BP one twenty-eight over eighty, RR's twenty-two, sats ninety-seven, alert, pain six"
+    }
+  ],
+  "treatments": [
+    "eye_shield_right",
+    "dressing_other",
+    "combat_pill_pack",
+    "hypothermia_prevention"
+  ],
+  "dressing_other_type": "burns dressing",
+  "hypothermia_prevention_type": "blizzard blanket",
+  "medications": [
+    {
+      "category": "fluid",
+      "name": "Hartmann's",
+      "dose": "1 L",
+      "route": "IV",
+      "time": "1655",
+      "quote": "one liter Hartmann's IV at sixteen fifty-five"
+    },
+    {
+      "category": "analgesic",
+      "name": "ketamine",
+      "dose": "20 mg",
+      "route": "IV",
+      "time": "1658",
+      "quote": "ketamine twenty milligrams IV at sixteen fifty-eight"
+    }
+  ],
+  "other_notes": [
+    "vehicle commander",
+    "RPG strike on the vehicle with fire",
+    "burns approx 18% TBSA"
+  ],
+  "first_responder_surname": "Kelly",
+  "first_responder_first_name": "Dan",
+  "first_responder_last4": "2225"
+}

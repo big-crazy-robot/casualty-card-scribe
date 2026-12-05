@@ -1,0 +1,11 @@
+{
+  "warnings": [],
+  "disagreements": [
+    "'OBES'/'OBEZ'/'OBS' at 10:42 read as observations (vitals) time 1042.",
+    "'Call her in scoop' (elevenlabs, assemblyai) vs 'collar and scoop' (openai): took 'collar and scoop' as it fits spinal care; collar and scoop go in notes.",
+    "Second set: 'he's a lip now' (elevenlabs) vs 'he's alert now' (others): took alert (AVPU A).",
+    "First set AVPU: 'responds to voice' in all transcripts, taken as V for first set."
+  ],
+  "dropped": [],
+  "problems": []
+}

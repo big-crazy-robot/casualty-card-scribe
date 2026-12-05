@@ -1,0 +1,10 @@
+{
+  "warnings": [],
+  "disagreements": [
+    "Casualty first name: Jas (ElevenLabs) vs Jazz (the other two); took 'Jas' as the first transcript gives surname and first name clearly, spelling uncertain. AssemblyAI 'K.' is read as a mishearing of 'Carr'.",
+    "Time of injury: ElevenLabs 'twenty forty-three November' vs 2040, 3 November in the other two; read as 2040 on 3 November, the time and date having run together.",
+    "Tourniquet was said then retracted as belonging to the other casualty, so no tourniquet recorded."
+  ],
+  "dropped": [],
+  "problems": []
+}

@@ -1,0 +1,9 @@
+{
+  "warnings": [],
+  "disagreements": [
+    "Evac: elevenlabs and assemblyai say \"Evac routine\"; openai has \"IV access routine\", which is a mishearing, so evac routine was taken and no IV access was recorded.",
+    "Respiratory rate: elevenlabs \"RRSP at 16\" and openai \"RESP 16\" are garbles of \"resp 16\"; assemblyai says \"resp 16\"."
+  ],
+  "dropped": [],
+  "problems": []
+}

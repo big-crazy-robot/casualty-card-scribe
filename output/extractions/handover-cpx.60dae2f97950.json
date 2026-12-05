@@ -1,0 +1,65 @@
+{
+  "disagreements": [
+    "Last four: elevenlabs and openai say 'nine one zero four' (9104); assemblyai wrote '49104' which looks like a run-together of 'four' from the preceding words and 9104. Took 9104 as two of three agree and it is four digits.",
+    "Unit: 'One Mercian' / '1 Mercian' agreed; recorded as 1 Mercian."
+  ],
+  "casualty_surname": "Ellis",
+  "casualty_first_name": "Jack",
+  "last4": "9104",
+  "battle_roster": "",
+  "gender": "M",
+  "service": "Army",
+  "unit": "1 Mercian",
+  "allergies": "morphine",
+  "date": "04-NOV-26",
+  "time_of_injury": "1750",
+  "evac": "priority",
+  "mechanisms": [
+    "fall"
+  ],
+  "mechanism_other_text": "",
+  "injuries": [
+    {
+      "location": "right hip",
+      "description": "painful, can't weight bear",
+      "body_part": "hip",
+      "side": "right",
+      "quote": "Painful right hip, can't weight bear."
+    }
+  ],
+  "tourniquets": [],
+  "vitals": [
+    {
+      "time": "1805",
+      "pulse_rate": "96",
+      "pulse_site": "radial",
+      "bp_systolic": "138",
+      "bp_diastolic": "88",
+      "resp_rate": "18",
+      "spo2": "98",
+      "avpu": "A",
+      "pain": "8",
+      "quote": "OBS at 18:05, pulse 96 radial, BP 138 over 88, RESPs 18, sats 98, alert, pain 8."
+    }
+  ],
+  "treatments": [],
+  "dressing_other_type": "",
+  "hypothermia_prevention_type": "",
+  "medications": [
+    {
+      "category": "analgesic",
+      "name": "ketamine",
+      "dose": "25 mg",
+      "route": "IM",
+      "time": "1810",
+      "quote": "Given ketamine, 25 milligrams IM at 18:10 instead."
+    }
+  ],
+  "other_notes": [
+    "fentanyl withheld (allergic to morphine)",
+    "fell off vehicle into wadi approx 3 m"
+  ],
+  "first_responder_surname": "",
+  "first_responder_first_name": "",
+  "first_responder_last4": ""
+}
