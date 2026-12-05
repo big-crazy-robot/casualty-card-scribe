@@ -111,3 +111,7 @@ optional evidence. `python scripts/export_ai_log.py` exports this project's Clau
 Markdown in `ai-log/`, replacing e-mail addresses, the user folder and every term in the git-ignored
 `scripts/redact.local.txt`. Whether to ship it is an open decision in `PLAN.md`. The setup session ran
 outside this repository and is not included.
+
+The brief's own text is not published: after every new export, replace the result of each read of
+`docs/TASK.md` in `ai-log/` with "[The brief's text is not published; a summary is in docs/BRIEF.md.]",
+and check that no sentence of the brief remains before committing.

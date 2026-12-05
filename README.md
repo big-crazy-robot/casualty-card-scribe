@@ -174,9 +174,12 @@ nothing.
 
 ## How AI coding tools were used
 
-Built in one sitting with Claude Code. *(Draft from the session - to be edited by me before sending.)*
+Built in one sitting with Claude Code (Claude Fable 5.2). The exported session is in [`ai-log/`](ai-log).
 
-- **Delegated:** reading the form and data, all code and tests, the model and price research against
+- **How I started it:** analysis only, no code. Read everything, check current versions online instead
+  of trusting memory, list the open questions with default answers, propose a plan and the top three
+  options for each part of the stack, then stop and wait for my answers.
+- **Delegated:** reading the form and the data, all code and tests, the model and price research against
   live documentation, the experiments.
 - **Decided by me:** what the headline number is; the 15/35 split against tuning to the answers; a $10
   spending cap with "check the key's limit first, save every result, ask before anything costly"; a
@@ -184,6 +187,14 @@ Built in one sitting with Claude Code. *(Draft from the session - to be edited b
 - **Where the first plan was changed by evidence:** one speech-to-text system became three after the
   bake-off; a transcription model was rejected for inventing fluent text; "accuracy over all fields" was
   demoted once an empty card scored 84.5% on it.
+- **Reviewed, not trusted:** I had a separate review agent read the finished code against the brief. It
+  found five real defects (a junctional tourniquet's time was lost; two tourniquets on one limb were
+  merged silently; the quote check matched parts of words; a limb with no side ticked both sides; a fifth
+  set of vital signs was dropped). All five were fixed. It also found that a few prompt examples come from
+  held-out recordings; I chose to disclose that (see "Rough edges") rather than re-run after seeing the
+  held-out errors.
 - **Checked rather than trusted:** every gate is a command (`ruff`, `pytest`, the scoring script); the PDF
   writer is proven against the 50 golden cards; the full run happened once, after the tuning set looked
   right.
+- **Before publishing:** a scan of every file for keys and personal data. The brief's own text is not
+  published; [`docs/BRIEF.md`](docs/BRIEF.md) summarises it.
