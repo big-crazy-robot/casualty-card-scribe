@@ -1,24 +1,25 @@
 ---
-id: TASK-6KQF
-title: 'Fill the TCCC PDF from a card'
+id: TASK-1NM8
+title: 'README for a founder'
 priority: P1
-status: RESOLVED
-module: pdf
+status: CLOSED_DONE
+module: docs
 area: ''
 batch: ''
 created: 2026-12-05
-closed:
+closed: 2026-12-07
 assignee: ''
-req: 'TASK:what-to-build'
+req: 'TASK:deliverables'
 source: ''
 ---
 
-# TASK-6KQF — Fill the TCCC PDF from a card
+# TASK-1NM8 — README for a founder
 
 - **Goal:** step of PLAN.md, see the title.
 - **Done criteria:**
-  - 50 PDFs in output/pdf; the ground truth through the filler reproduces all 50 golden cards.
+  - README.md holds the result, method, decisions, failures and run steps.
 - **Log:**
+  - 07.12.2026 - done criteria checked (ruff, format, 41 tests pass; 150 transcripts, 50 cards, 50 PDFs); CLOSED_DONE.
   - 05.12.2026 - done and verified in the session; RESOLVED, waiting for the developer to close.
   - 2026-12-05 — created.
 

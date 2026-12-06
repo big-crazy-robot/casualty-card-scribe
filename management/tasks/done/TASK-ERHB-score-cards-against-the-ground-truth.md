@@ -2,12 +2,12 @@
 id: TASK-ERHB
 title: 'Score cards against the ground truth'
 priority: P1
-status: RESOLVED
+status: CLOSED_DONE
 module: score
 area: ''
 batch: ''
 created: 2026-12-05
-closed:
+closed: 2026-12-07
 assignee: ''
 req: 'TASK:deliverables'
 source: ''
@@ -19,6 +19,7 @@ source: ''
 - **Done criteria:**
   - python -m scribe score prints the table and writes output/score.json; truth against itself scores 100%.
 - **Log:**
+  - 07.12.2026 - done criteria checked (ruff, format, 41 tests pass; 150 transcripts, 50 cards, 50 PDFs); CLOSED_DONE.
   - 05.12.2026 - done and verified in the session; RESOLVED, waiting for the developer to close.
   - 2026-12-05 — created.
 

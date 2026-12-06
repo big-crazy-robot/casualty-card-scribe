@@ -1,24 +1,25 @@
 ---
-id: TASK-MZRE
-title: 'Transcribe the 50 handovers'
+id: TASK-3H1I
+title: 'Extract the card from transcripts'
 priority: P1
-status: RESOLVED
-module: stt
+status: CLOSED_DONE
+module: extract
 area: ''
 batch: ''
 created: 2026-12-05
-closed:
+closed: 2026-12-07
 assignee: ''
 req: 'TASK:what-to-build'
 source: ''
 ---
 
-# TASK-MZRE — Transcribe the 50 handovers
+# TASK-3H1I — Extract the card from transcripts
 
 - **Goal:** step of PLAN.md, see the title.
 - **Done criteria:**
-  - 50 transcripts from each of three systems in output/transcripts, cached.
+  - 50 cards in output/cards with a review file each; unit tests with a fake model.
 - **Log:**
+  - 07.12.2026 - done criteria checked (ruff, format, 41 tests pass; 150 transcripts, 50 cards, 50 PDFs); CLOSED_DONE.
   - 05.12.2026 - done and verified in the session; RESOLVED, waiting for the developer to close.
   - 2026-12-05 — created.
 

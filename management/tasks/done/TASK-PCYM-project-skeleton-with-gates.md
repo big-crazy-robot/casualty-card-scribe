@@ -2,12 +2,12 @@
 id: TASK-PCYM
 title: 'Project skeleton with gates'
 priority: P1
-status: RESOLVED
+status: CLOSED_DONE
 module: platform
 area: ''
 batch: ''
 created: 2026-12-05
-closed:
+closed: 2026-12-07
 assignee: ''
 req: 'TASK:deliverables'
 source: ''
@@ -19,6 +19,7 @@ source: ''
 - **Done criteria:**
   - uv sync, ruff and pytest pass.
 - **Log:**
+  - 07.12.2026 - done criteria checked (ruff, format, 41 tests pass; 150 transcripts, 50 cards, 50 PDFs); CLOSED_DONE.
   - 05.12.2026 - done and verified in the session; RESOLVED, waiting for the developer to close.
   - 2026-12-05 — created.
 
