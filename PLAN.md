@@ -57,8 +57,8 @@ detail, so a blank field is the safe default and the score reports invented valu
 - Personal data removed from what ships: the session log under `management/logs/` (e-mail address, the
   folder named after the developer) and the exported AI log (`ai-log/`, redacted by
   `scripts/export_ai_log.py`).
-- Open for the developer: edit the "How AI coding tools were used" section of the README in your own
-  words; close the six RESOLVED tasks.
+- Submitted 05.12.2026: the repository link was sent in reply to the recruiter's thread; the README's
+  AI-tools section is final; the six step tasks were closed on 07.12.2026.
 
 ## Steps
 
