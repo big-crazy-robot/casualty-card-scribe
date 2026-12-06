@@ -48,7 +48,7 @@ detail, so a blank field is the safe default and the score reports invented valu
   held-out score was seen.
 - Published: https://github.com/big-crazy-robot/casualty-card-scribe (public). The commit e-mail stays
   as the developer set it.
-- Next (the developer's): edit the AI-tools section of the README, reply to the email with the link.
+- Next: the follow-up conversation on 08.12.2026, 16:00.
 - Independent review (05.12.2026) found, and these were fixed: a junctional tourniquet's time was lost,
   conflicting values of two tourniquets on one limb were merged silently, the quote check matched parts
   of words, a limb with no side ticked both sides, a fifth set of vitals was dropped. Found and disclosed
